@@ -1,0 +1,9 @@
+[
+ {"out":"2026-12-10_story_plaques","kind":"card","theme":"blanc","kick":"PLÂTRERIE","title":"Niches, arches, meubles sur mesure.","sub":"En plaques de plâtre, prêts à peindre.","foot":"Plâtrerie et peinture"},
+ {"out":"2026-12-11_story_teinte","kind":"card","theme":"pierre","kick":"PEINTURE","title":"Testez la teinte sur le mur.","sub":"Regardez-la à plusieurs heures de la journée.","foot":"Conseil couleur"},
+ {"out":"2026-12-12_story_sol_bois","kind":"photo","theme":"ciel","photo":"photos_selection/sols/parquet/sol-pvc-lames-bois-couloir-escalier.jpg","pos":"50% 50%","paneltop":1230,"kick":"SOLS","title":"Un sol effet bois, jusqu’aux marches.","foot":"Sols PVC et moquette"},
+ {"out":"2026-12-13_story_couleurs","kind":"card","theme":"marine","kick":"COULEURS","title":"Vous oseriez laquelle ?","sub":"Bleu marine, vert olive, tons doux ou turquoise.","foot":"Peinture et décoration"},
+ {"out":"2026-12-14_story_terrasse","kind":"photo","theme":"pierre","photo":"photos_selection/carrelage-faience/carrelage-terrasse-dalles-sur-plots-effet-bois-maison.jpg","pos":"50% 50%","paneltop":1230,"kick":"CARRELAGE","title":"Une terrasse en dalles sur plots.","foot":"Carrelage extérieur"},
+ {"out":"2026-12-15_story_bandes","kind":"card","theme":"blanc","kick":"PLÂTRERIE","title":"Les bandes à joints.","sub":"Un travail invisible sous la peinture.","foot":"Plâtrerie et peinture"},
+ {"out":"2026-12-16_story_projet","kind":"card","theme":"ciel","kick":"DEVIS GRATUIT","title":"Un projet ?","sub":"Envoyez-nous quelques photos en message privé.","foot":"Lyon et alentours"}
+]
