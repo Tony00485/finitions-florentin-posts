@@ -21,7 +21,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg | 2026-11-27 (story) |
 | carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg | 2026-12-11 (Reel) |
 | carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg | 2026-12-11 (Reel) |
-| carrelage-faience/carrelage-terrasse-dalles-sur-plots-effet-bois-maison.jpg | 2026-12-15 |
+| carrelage-faience/carrelage-terrasse-dalles-sur-plots-effet-bois-maison.jpg | 2026-12-15; 2026-12-14 (story) |
 | carrelage-faience/carrelage-wc-marbre-grand-format-pose.jpg | 2026-12-11 (Reel) |
 | carrelage-faience/credence-faience-verte-cuisine-carreaux-ciment.jpg | 2026-12-10 |
 | carrelage-faience/etancheite-receveur-douche-a-carreler.jpg | 2026-12-09 (Reel) |
@@ -110,7 +110,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | sols/parquet/parquet-escalier-chene-naturel.jpg | 2026-11-24 |
 | sols/parquet/parquet-piece-lumineuse-mur-vert-olive.jpg | 2026-11-25 (Reel) |
 | sols/parquet/parquet-piece-murs-vert-fonce.jpg | 2026-11-25 (Reel) |
-| sols/parquet/sol-pvc-lames-bois-couloir-escalier.jpg |  |
+| sols/parquet/sol-pvc-lames-bois-couloir-escalier.jpg | 2026-12-12 (story) |
 | sols/poncage-vitrification/poncage-vitrification-parquet-batons-rompus.jpg | 2026-12-28 |
 | sols/poncage-vitrification/poncage-vitrification-parquet-chene-miel.jpg | 2026-11-30 (Google) |
 | sols/pvc-moquette/moquette-dalles-grises-bureaux-lumineux.jpg | 2026-12-17 (Google) |

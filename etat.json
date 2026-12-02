@@ -630,7 +630,7 @@
    "faux_plafond (21/11)",
    "isolation_doublage (28/11)"
   ],
-  "stories_programmees_jusqu_au": "2026-12-09",
+  "stories_programmees_jusqu_au": "2026-12-16",
   "stories_26_11_02_12": {
    "source": "sources/stories_2026-11-26_12-02.json",
    "sujets": [
@@ -653,6 +653,18 @@
     "07/12 sol PVC effet béton (photo)",
     "08/12 tache d'humidité (carte)",
     "09/12 marches carrelées (photo)"
+   ]
+  },
+  "stories_10_12_16_12": {
+   "source": "sources/stories_2026-12-10_12-16.json",
+   "sujets": [
+    "10/12 plaques sur mesure (carte)",
+    "11/12 tester la teinte (carte)",
+    "12/12 sol effet bois jusqu'aux marches (photo)",
+    "13/12 vous oseriez laquelle (carte)",
+    "14/12 terrasse dalles sur plots (photo)",
+    "15/12 bandes à joints (carte)",
+    "16/12 un projet ? devis (carte)"
    ]
   }
  }

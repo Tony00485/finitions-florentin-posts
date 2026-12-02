@@ -243,3 +243,5 @@ NOTE 26/11 : story d'avis client (Valentin) reprise EN ENTIER à la demande d'An
 STORIES « AVIS CLIENTS » PROGRAMMÉES : vendredi 27/11 de 19h00 à 19h16 (9 stories, IG uniquement). Source : tools/story_avis.py → ig/stories/avis/. Clients anonymisés (« Client · type de chantier »). Anthony les range lui-même en « à la une » → « Avis clients ». Josephine retirée (demande d'Anthony). Post fil avec un seul avis : proposé (dimanche), non demandé.
 
 28/11 : reel « Tu choisis laquelle ? 1-2-3-4 » (couleurs, engagement en commentaires) programmé à 20h (IG+FB), musique Cool. Source : sources/reel_choix_couleur.json. Idée à réutiliser (une fois tous les 10-15 jours) : reels « Tu choisis laquelle ? » sur sols, carrelage, papiers peints.
+
+NOTE 02/12 : stories programmées jusqu'au 16/12 (sources/stories_2026-12-10_12-16.json). Photos isolation-*laine-de-verre* : marque d'isolant lisible (ISOVER) sur certaines (ex. isolation-plafond-grand-plateau) : ne pas les utiliser en image seule. placo-plafond-plaques-de-platre-vitrine-commerce : marquage de plaque + rue visibles, éviter.
