@@ -245,3 +245,5 @@ STORIES « AVIS CLIENTS » PROGRAMMÉES : vendredi 27/11 de 19h00 à 19h16 (9 st
 28/11 : reel « Tu choisis laquelle ? 1-2-3-4 » (couleurs, engagement en commentaires) programmé à 20h (IG+FB), musique Cool. Source : sources/reel_choix_couleur.json. Idée à réutiliser (une fois tous les 10-15 jours) : reels « Tu choisis laquelle ? » sur sols, carrelage, papiers peints.
 
 NOTE 02/12 : stories programmées jusqu'au 16/12 (sources/stories_2026-12-10_12-16.json). Photos isolation-*laine-de-verre* : marque d'isolant lisible (ISOVER) sur certaines (ex. isolation-plafond-grand-plateau) : ne pas les utiliser en image seule. placo-plafond-plaques-de-platre-vitrine-commerce : marquage de plaque + rue visibles, éviter.
+
+NOTE 09/12 : planning vérifié (tous posts couverts jusqu'au 01/01/2027, aucun brouillon). Stories programmées jusqu'au 24/12 (sources/stories_2026-12-17_12-24.json, dont 24/12 « Belles fêtes »). Prochaine échéance : créer la suite des posts à partir du 02/01/2027 (reels mardi/jeudi/dimanche 20h + posts décalés déjà en place les 2, 4, 6, 8, 11/01).

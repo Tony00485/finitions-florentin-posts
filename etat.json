@@ -630,7 +630,7 @@
    "faux_plafond (21/11)",
    "isolation_doublage (28/11)"
   ],
-  "stories_programmees_jusqu_au": "2026-12-16",
+  "stories_programmees_jusqu_au": "2026-12-24",
   "stories_26_11_02_12": {
    "source": "sources/stories_2026-11-26_12-02.json",
    "sujets": [
@@ -666,6 +666,20 @@
     "15/12 bandes à joints (carte)",
     "16/12 un projet ? devis (carte)"
    ]
+  },
+  "stories_17_12_24_12": {
+   "source": "sources/stories_2026-12-17_12-24.json",
+   "sujets": [
+    "17/12 mur lisse avant la 1re couche (carte)",
+    "18/12 logement d'avant 1949 / plomb (carte)",
+    "19/12 vagues terracotta (photo)",
+    "20/12 accueil vert olive locaux pros (photo)",
+    "21/12 ragréage sol plan (photo)",
+    "22/12 PENDANT/APRÈS faux plafond à spots (split)",
+    "23/12 revêtement doré (carte)",
+    "24/12 belles fêtes de fin d'année (carte)"
+   ]
   }
- }
+ },
+ "verif_2026_12_09": "Planning vérifié dans Metricool : posts IG/FB, LinkedIn page, LinkedIn perso et Google couverts jusqu'au 01/01/2027 (aucun brouillon). Stories ajoutées 17-24/12."
 }

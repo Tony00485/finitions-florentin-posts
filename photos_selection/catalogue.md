@@ -50,7 +50,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg | 2026-11-29 (Reel) |
 | papier-peint/papier-peint-panoramique-tropical-veranda-sol-gris.jpg | 2026-11-29 (Reel) |
 | papier-peint/papier-peint-paons-bleu-nuit-sous-escalier.jpg | 11/11/2026 (Google) |
-| peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg | 2026-12-13 (Reel) |
+| peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg | 2026-12-13 (Reel); 2026-12-20 (story) |
 | peinture/peinture-cabinet-dentaire-mur-bleu-electrique.jpg | 2026-11-26 |
 | peinture/peinture-couloir-bleu-marine-sol-carrelage.jpg | 2026-12-13 (Reel) |
 | peinture/peinture-couloir-bleu-nuit-porte-integree.jpg | 2026-12-01 |
@@ -64,7 +64,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | peinture/peinture-mur-arches-peintes-tons-doux.jpg | 2026-12-13 (Reel) |
 | peinture/peinture-mur-ratisse-lisse-salon-plafond-blanc.jpg | 2026-12-17 (Reel) |
 | peinture/peinture-mur-rouge-vif-niches-blanches-ondulees.jpg | 2026-12-22 |
-| peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg | 2026-12-20 |
+| peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg | 2026-12-20; 2026-12-19 (story) |
 | peinture/peinture-portail-gris-anthracite-exterieur-maison.jpg | 2026-11-19 (Google) |
 | peinture/peinture-preparation-mur-enduit-ratissage-poutres-cuisine-ouverte.jpg | 2026-12-17 (Reel) |
 | peinture/peinture-salon-ancien-jaune-ocre-parquet-chevrons.jpg | 2026-12-28 (Google) |
@@ -100,8 +100,8 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | placo/placo-salle-de-bains-plaques-hydrofuges-bandes.jpg |  |
 | placo/placo-salle-de-bains-plaques-hydrofuges-niches.jpg | 2026-12-09 (Reel) |
 | placo/platrerie-doublage-bandes-a-joints-fenetres-pret-a-peindre.jpg | 2026-11-28 (Reel) |
-| placo/platrerie-faux-plafond-ossature-metallique-avant-plaques-de-platre.jpg | 2026-11-21 (Reel) |
-| placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg | 2026-11-21 (Reel) |
+| placo/platrerie-faux-plafond-ossature-metallique-avant-plaques-de-platre.jpg | 2026-11-21 (Reel); 2026-12-22 (story) |
+| placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg | 2026-11-21 (Reel); 2026-12-22 (story) |
 | sols/parquet/parquet-chene-clair-piece-vide.jpg | 2026-11-25 (Reel) |
 | sols/parquet/parquet-chene-miel-piece-blanche.jpg | 2026-11-24 (story) |
 | sols/parquet/parquet-chene-naturel-murs-turquoise.jpg | 2026-12-13 (Reel) |
@@ -118,7 +118,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | sols/pvc-moquette/sol-pvc-batons-rompus-couloir-vert-pale.jpg | 2026-12-08 |
 | sols/pvc-moquette/sol-pvc-dalles-effet-beton-gris.jpg | 2026-12-07 (story) |
 | sols/pvc-moquette/sol-pvc-lames-effet-bois-espace-bureaux.jpg | 2026-12-06 (Reel) |
-| sols/sol-ragreage-autolissant-couloir-appartement.jpg | 2026-12-14 (Google) |
+| sols/sol-ragreage-autolissant-couloir-appartement.jpg | 2026-12-14 (Google); 2026-12-21 (story) |
 | peinture/peinture-salon-haussmannien-cheminee-marbre-rose-preparation-ratissage.jpg | 2026-11-29 (Reel pendant/après) — photo PENDANT (préparation, ratissage) du même salon, envoyée par le gérant le 08/11 |
 | sinistre/sinistre-degat-des-eaux-plafond-avant-travaux.jpg | 2026-12-04 (Reel, story) — vraie photo AVANT (dégât des eaux), même pièce que les 2 suivantes |
 | sinistre/sinistre-degat-des-eaux-plafond-preparation-enduit.jpg | 2026-12-04 (Reel) — PENDANT (enduit, ratissage) |
