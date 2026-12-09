@@ -1,0 +1,10 @@
+[
+ {"out":"2026-12-17_story_preparation","kind":"card","theme":"pierre","kick":"PEINTURE","title":"Un mur lisse avant la première couche.","sub":"Rebouchage, enduit, ratissage, ponçage.","foot":"Préparation des murs"},
+ {"out":"2026-12-18_story_plomb","kind":"card","theme":"ciel","kick":"HABITAT ANCIEN","title":"Logement d’avant 1949 ?","sub":"Il peut contenir de la peinture au plomb. Le diagnostic CREP permet de la repérer.","foot":"Peinture dans l’ancien"},
+ {"out":"2026-12-19_story_vagues","kind":"photo","theme":"blanc","photo":"photos_selection/peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg","pos":"50% 50%","paneltop":1230,"kick":"PEINTURE DÉCORATIVE","title":"La peinture devient décor.","foot":"Peinture et décoration"},
+ {"out":"2026-12-20_story_accueil","kind":"photo","theme":"marine","photo":"photos_selection/peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg","pos":"50% 50%","paneltop":1230,"kick":"LOCAUX PROFESSIONNELS","title":"Un accueil en vert olive.","foot":"Commerces et bureaux"},
+ {"out":"2026-12-21_story_ragreage","kind":"photo","theme":"pierre","photo":"photos_selection/sols/sol-ragreage-autolissant-couloir-appartement.jpg","pos":"50% 50%","paneltop":1230,"kick":"SOLS","title":"Un sol plan avant le revêtement.","foot":"Ragréage et sols"},
+ {"out":"2026-12-22_story_fauxplafond","kind":"split","theme":"marine","avant":"photos_selection/placo/platrerie-faux-plafond-ossature-metallique-avant-plaques-de-platre.jpg","apres":"photos_selection/placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg","title":"Faux plafond à spots","foot":"Plâtrerie sur mesure"},
+ {"out":"2026-12-23_story_dore","kind":"card","theme":"blanc","kick":"REVÊTEMENTS MURAUX","title":"Un mur qui accroche la lumière.","sub":"Revêtement doré texturé autour d’une porte cintrée.","foot":"Papier peint et revêtements"},
+ {"out":"2026-12-24_story_fetes","kind":"card","theme":"pierre","kick":"FINITIONS FLORENTIN","title":"Belles fêtes de fin d’année.","sub":"Merci pour votre confiance.","foot":"Lyon et alentours","cta":"Merci"}
+]
