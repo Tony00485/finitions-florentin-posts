@@ -1,0 +1,84 @@
+[
+ {
+  "out": "2026-12-25_story_moulures",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/peinture/peinture-salon-boiseries-blanches-cheminee-marbre-parquet.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PEINTURE",
+  "title": "Boiseries blanches et cheminée.",
+  "foot": "Appartements anciens"
+ },
+ {
+  "out": "2026-12-26_story_cee",
+  "kind": "card",
+  "theme": "marine",
+  "kick": "ISOLATION · RGE",
+  "title": "Le dossier CEE ? Nous le gérons.",
+  "sub": "Selon éligibilité, la prime est déduite de la facture.",
+  "foot": "Isolation par l’intérieur"
+ },
+ {
+  "out": "2026-12-27_story_mosaique",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/carrelage-faience/carrelage-salle-de-bains-mosaique-blanche-baignoire.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "SALLE DE BAINS",
+  "title": "La mosaïque blanche.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2026-12-28_story_parquet",
+  "kind": "card",
+  "theme": "pierre",
+  "kick": "PARQUET",
+  "title": "Et s’il suffisait de le rénover ?",
+  "sub": "Ponçage puis vitrification, selon l’état du parquet.",
+  "foot": "Parquets anciens"
+ },
+ {
+  "out": "2026-12-29_story_motifs",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PAPIER PEINT",
+  "title": "Un mur en relief graphique.",
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2026-12-30_story_courbe",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/placo/placo-faux-plafond-courbe-cloisons-grande-piece.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PLÂTRERIE",
+  "title": "Des courbes sur mesure.",
+  "foot": "Faux plafonds et cloisons"
+ },
+ {
+  "out": "2026-12-31_story_merci",
+  "kind": "card",
+  "theme": "degrade",
+  "kick": "FINITIONS FLORENTIN",
+  "title": "Merci pour 2026.",
+  "sub": "Rendez-vous en 2027 pour de nouveaux chantiers.",
+  "foot": "Lyon et alentours",
+  "cta": "Merci"
+ },
+ {
+  "out": "2027-01-01_story_voeux",
+  "kind": "card",
+  "theme": "pierre",
+  "kick": "FINITIONS FLORENTIN",
+  "title": "Bonne année 2027.",
+  "sub": "Plein de beaux projets à vous.",
+  "foot": "Lyon et alentours",
+  "cta": "Merci"
+ }
+]

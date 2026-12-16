@@ -1,0 +1,22 @@
+[
+ {
+  "out": "2027-01-04_google43",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/sinistre/sinistre-degat-des-eaux-plafond-avant-travaux.jpg",
+  "pos": "35% 50%",
+  "kick": "DÉGÂT DES EAUX",
+  "title": "Un plafond abîmé par l’eau ?",
+  "sub": "Devis détaillé pour votre assureur, puis remise en état."
+ },
+ {
+  "out": "2027-01-07_google43",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/papier-peint/papier-peint-panoramique-tropical-veranda-sol-gris.jpg",
+  "pos": "50% 55%",
+  "kick": "PAPIER PEINT",
+  "title": "Un panoramique pour tout changer.",
+  "sub": "Préparation du mur et pose à Lyon."
+ }
+]

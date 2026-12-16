@@ -1,0 +1,57 @@
+[
+ {
+  "out": "2027-01-03_n_erreurs_peinture",
+  "theme": "pierre",
+  "kind": "checks",
+  "kick": "ERREURS À ÉVITER",
+  "title": "Avant de peindre, évitez ces 4 pièges.",
+  "items": [
+   "Peindre un mur gras sans le lessiver",
+   "Poncer sans dépoussiérer ensuite",
+   "Oublier la sous-couche sur du neuf",
+   "Repeindre sans traiter l’humidité"
+  ],
+  "foot": "La préparation fait le résultat"
+ },
+ {
+  "out": "2027-01-05_n_douche_etanche",
+  "theme": "marine",
+  "kind": "stat",
+  "kick": "VRAI OU FAUX · SALLE DE BAINS",
+  "title": "Le carrelage suffit à rendre une douche étanche ?",
+  "stat": "Non.",
+  "items": [
+   [
+    "Les joints",
+    "L’eau peut s’infiltrer aux angles"
+   ],
+   [
+    "Dessous",
+    "Protection à l’eau selon le support"
+   ]
+  ],
+  "foot": "Plâtrerie, étanchéité, carrelage"
+ },
+ {
+  "out": "2027-01-07_n_cloison_bruit",
+  "theme": "ciel",
+  "kind": "numbers",
+  "kick": "CLOISONS",
+  "title": "Moins de bruit entre deux pièces ?",
+  "items": [
+   [
+    "Un isolant dans la cloison",
+    "Il remplit le vide de l’ossature et améliore l’acoustique"
+   ],
+   [
+    "Une pose soignée",
+    "Des panneaux bien jointifs, en bas comme en haut"
+   ],
+   [
+    "Une épaisseur adaptée",
+    "À choisir selon le confort recherché"
+   ]
+  ],
+  "foot": "Cloisons en plaques de plâtre"
+ }
+]

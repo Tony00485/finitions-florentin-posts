@@ -1,0 +1,30 @@
+{
+ "steps": [
+  {
+   "photo": "photos_selection/peinture/peinture-magasin-mur-orange-vif-eclairage-lineaire.jpg",
+   "tag": "BOUTIQUE",
+   "cap": "Un mur orange vif",
+   "hook": "Votre local mérite mieux qu’un mur blanc ?"
+  },
+  {
+   "photo": "photos_selection/peinture/peinture-cabinet-dentaire-mur-bleu-electrique.jpg",
+   "tag": "CABINET DENTAIRE",
+   "cap": "Un bleu électrique"
+  },
+  {
+   "photo": "photos_selection/peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg",
+   "tag": "ACCUEIL",
+   "cap": "Des tons vert olive"
+  }
+ ],
+ "end": {
+  "kind": "card",
+  "theme": "marine",
+  "kick": "COMMERCES ET BUREAUX",
+  "title": "La couleur pour vos locaux.",
+  "sub": "Nous organisons le chantier selon votre activité.",
+  "foot": "Lyon et alentours"
+ },
+ "dur": 2.4,
+ "fade": 0.5
+}

@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "photo": "photos_selection/peinture/peinture-salon-ancien-jaune-ocre-parquet-chevrons.jpg",
+   "tag": "JAUNE OCRE",
+   "cap": "Murs, portes et moulures",
+   "hook": "Votre intérieur manque de chaleur ?"
+  },
+  {
+   "photo": "photos_selection/peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg",
+   "tag": "EN VAGUES",
+   "cap": "Terracotta, ocre et beige"
+  },
+  {
+   "photo": "photos_selection/peinture/peinture-salon-soubassement-terracotta-fresque-carreaux-hexagonaux.jpg",
+   "tag": "SOUBASSEMENT",
+   "cap": "Terracotta en partie basse"
+  },
+  {
+   "photo": "photos_selection/peinture/peinture-cuisine-bordeaux-ilot-central.jpg",
+   "tag": "BORDEAUX",
+   "cap": "Une cuisine qui a du caractère"
+  }
+ ],
+ "end": {
+  "kind": "card",
+  "theme": "degrade",
+  "kick": "PEINTURE · LYON",
+  "title": "Des couleurs qui réchauffent.",
+  "sub": "Nous vous conseillons la teinte et la finition.",
+  "foot": "Lyon et alentours"
+ },
+ "dur": 2.4,
+ "fade": 0.5
+}

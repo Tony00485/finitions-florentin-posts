@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "photo": "photos_selection/sols/sol-ragreage-autolissant-couloir-appartement.jpg",
+   "tag": "PRÉPARATION",
+   "cap": "Ragréage : un support plan",
+   "hook": "Un beau sol commence avant le sol"
+  },
+  {
+   "photo": "photos_selection/sols/parquet/parquet-chene-pose-colle-en-cours-lames-visibles.jpg",
+   "tag": "POSE",
+   "cap": "Parquet collé, lame après lame"
+  },
+  {
+   "photo": "photos_selection/sols/poncage-vitrification/poncage-vitrification-parquet-batons-rompus.jpg",
+   "tag": "FINITION",
+   "cap": "Ponçage et vitrification"
+  },
+  {
+   "photo": "photos_selection/sols/parquet/parquet-chene-miel-piece-blanche.jpg",
+   "tag": "RÉALISATION",
+   "cap": "Un parquet en chêne"
+  }
+ ],
+ "end": {
+  "kind": "card",
+  "theme": "pierre",
+  "kick": "SOLS · LYON",
+  "title": "Du support à la finition.",
+  "sub": "Ragréage, pose, ponçage, vitrification.",
+  "foot": "Lyon et alentours"
+ },
+ "dur": 2.4,
+ "fade": 0.5
+}
