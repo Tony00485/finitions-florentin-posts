@@ -247,3 +247,6 @@ STORIES « AVIS CLIENTS » PROGRAMMÉES : vendredi 27/11 de 19h00 à 19h16 (9 st
 NOTE 02/12 : stories programmées jusqu'au 16/12 (sources/stories_2026-12-10_12-16.json). Photos isolation-*laine-de-verre* : marque d'isolant lisible (ISOVER) sur certaines (ex. isolation-plafond-grand-plateau) : ne pas les utiliser en image seule. placo-plafond-plaques-de-platre-vitrine-commerce : marquage de plaque + rue visibles, éviter.
 
 NOTE 09/12 : planning vérifié (tous posts couverts jusqu'au 01/01/2027, aucun brouillon). Stories programmées jusqu'au 24/12 (sources/stories_2026-12-17_12-24.json, dont 24/12 « Belles fêtes »). Prochaine échéance : créer la suite des posts à partir du 02/01/2027 (reels mardi/jeudi/dimanche 20h + posts décalés déjà en place les 2, 4, 6, 8, 11/01).
+
+NOTE 16/12 : posts, reels (3, 5, 7/01 à 20h), LinkedIn page et perso et Google programmés jusqu'au 08/01/2027 ; stories jusqu'au 01/01. Prochaine tâche : suite à partir du 09/01 (IG/FB déjà en place le 11/01).
+ENSEIGNE : photo peinture-facade-boutique-renovee-vitrine.jpg affiche le nom de la boutique ; utiliser uniquement la version « -enseigne-floutee ». Le post LinkedIn page du 13/12 est parti avec le nom lisible (signalé à Anthony).

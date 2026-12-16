@@ -1,6 +1,6 @@
 {
  "dernier_fond": "ciel",
- "programme_jusqu_au": "2027-01-01",
+ "programme_jusqu_au": "2027-01-08",
  "posts": [
   {
    "date": "2026-11-04",
@@ -630,7 +630,7 @@
    "faux_plafond (21/11)",
    "isolation_doublage (28/11)"
   ],
-  "stories_programmees_jusqu_au": "2026-12-24",
+  "stories_programmees_jusqu_au": "2027-01-01",
   "stories_26_11_02_12": {
    "source": "sources/stories_2026-11-26_12-02.json",
    "sujets": [
@@ -679,7 +679,52 @@
     "23/12 revêtement doré (carte)",
     "24/12 belles fêtes de fin d'année (carte)"
    ]
+  },
+  "stories_25_12_01_01": {
+   "source": "sources/stories_2026-12-25_01-01.json",
+   "sujets": [
+    "25/12 boiseries blanches",
+    "26/12 dossier CEE",
+    "27/12 mosaïque blanche",
+    "28/12 rénover un parquet",
+    "29/12 papier peint relief",
+    "30/12 faux plafond courbe",
+    "31/12 merci 2026",
+    "01/01 bonne année"
+   ]
   }
  },
- "verif_2026_12_09": "Planning vérifié dans Metricool : posts IG/FB, LinkedIn page, LinkedIn perso et Google couverts jusqu'au 01/01/2027 (aucun brouillon). Stories ajoutées 17-24/12."
+ "verif_2026_12_09": "Planning vérifié dans Metricool : posts IG/FB, LinkedIn page, LinkedIn perso et Google couverts jusqu'au 01/01/2027 (aucun brouillon). Stories ajoutées 17-24/12.",
+ "semaine_2027_01_02_08": {
+  "igfb_cartes": {
+   "01-03": "erreurs avant de peindre (pierre)",
+   "01-05": "douche et étanchéité (marine)",
+   "01-07": "cloison et bruit (ciel)"
+  },
+  "igfb_photos_deja_en_place": [
+   "01-02 crédence",
+   "01-04 devanture (image floutée)",
+   "01-06 salon moulures",
+   "01-08 mur rouge"
+  ],
+  "reels_20h": {
+   "01-03": "sol en étapes",
+   "01-05": "couleur commerces",
+   "01-07": "couleurs chaudes"
+  },
+  "linkedin_page": "02 au 08/01, même sujet qu'IG/FB",
+  "linkedin_perso": {
+   "01-02": "terrasse",
+   "01-03": "laque boiseries",
+   "01-04": "texte: travail invisible",
+   "01-05": "meuble TV",
+   "01-06": "tache d'humidité",
+   "01-07": "texte: devis et écoute",
+   "01-08": "cabinet dentaire"
+  },
+  "google": {
+   "01-04": "dégât des eaux",
+   "01-07": "papier peint panoramique"
+  }
+ }
 }

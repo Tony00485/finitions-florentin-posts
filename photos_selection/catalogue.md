@@ -17,7 +17,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | carrelage-faience/carrelage-escalier-exterieur-marches.jpg | 2026-12-09 (story) |
 | carrelage-faience/carrelage-grand-format-effet-metal-oxyde.jpg | 2026-12-11 (Reel) |
 | carrelage-faience/carrelage-mur-gris-grand-format-salle-de-bains.jpg | 2026-12-20 (Reel) |
-| carrelage-faience/carrelage-salle-de-bains-mosaique-blanche-baignoire.jpg | 2026-12-20 (Reel) |
+| carrelage-faience/carrelage-salle-de-bains-mosaique-blanche-baignoire.jpg | 2026-12-20 (Reel); 2026-12-27 (story) |
 | carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg | 2026-11-27 (story) |
 | carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg | 2026-12-11 (Reel) |
 | carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg | 2026-12-11 (Reel) |
@@ -47,33 +47,33 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | papier-peint/papier-peint-fresque-abstraite-couloir-colore.jpg | 2026-11-29 (story) |
 | papier-peint/papier-peint-fresque-feuilles-terracotta-poutres-anciennes.jpg | 2026-12-06 |
 | papier-peint/papier-peint-geometrique-noir-beige-verriere.jpg | 2026-11-22 (story) |
-| papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg | 2026-11-29 (Reel) |
-| papier-peint/papier-peint-panoramique-tropical-veranda-sol-gris.jpg | 2026-11-29 (Reel) |
+| papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg | 2026-11-29 (Reel); 2026-12-29 (story) |
+| papier-peint/papier-peint-panoramique-tropical-veranda-sol-gris.jpg | 2026-11-29 (Reel); 2027-01-07 (Google) |
 | papier-peint/papier-peint-paons-bleu-nuit-sous-escalier.jpg | 11/11/2026 (Google) |
-| peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg | 2026-12-13 (Reel); 2026-12-20 (story) |
-| peinture/peinture-cabinet-dentaire-mur-bleu-electrique.jpg | 2026-11-26 |
+| peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg | 2026-12-13 (Reel); 2026-12-20 (story); 2027-01-05 (Reel) |
+| peinture/peinture-cabinet-dentaire-mur-bleu-electrique.jpg | 2026-11-26; 2027-01-05 (Reel) |
 | peinture/peinture-couloir-bleu-marine-sol-carrelage.jpg | 2026-12-13 (Reel) |
 | peinture/peinture-couloir-bleu-nuit-porte-integree.jpg | 2026-12-01 |
-| peinture/peinture-cuisine-bordeaux-ilot-central.jpg | 14/11/2026 |
+| peinture/peinture-cuisine-bordeaux-ilot-central.jpg | 14/11/2026; 2027-01-07 (Reel) |
 | peinture/peinture-entree-arche-boiseries-parquet-chevrons.jpg | 2026-12-31 |
 | peinture/peinture-escalier-chene-courbe-blanche-porte-bleu-canard.jpg | 2026-12-12 |
 | peinture/peinture-espace-pause-orange-terracotta-credence-verte.jpg | 2026-12-26 |
-| peinture/peinture-facade-boutique-renovee-vitrine.jpg | 2026-12-13 |
+| peinture/peinture-facade-boutique-renovee-vitrine.jpg | 2026-12-13 — ENSEIGNE LISIBLE : ne jamais publier cette version, utiliser la version floutée |
 | peinture/peinture-facade-orange-terrasse-bois-lyon.jpg | 2026-11-19; 2026-11-19 (story) |
-| peinture/peinture-magasin-mur-orange-vif-eclairage-lineaire.jpg | 2026-12-19 |
+| peinture/peinture-magasin-mur-orange-vif-eclairage-lineaire.jpg | 2026-12-19; 2027-01-05 (Reel) |
 | peinture/peinture-mur-arches-peintes-tons-doux.jpg | 2026-12-13 (Reel) |
 | peinture/peinture-mur-ratisse-lisse-salon-plafond-blanc.jpg | 2026-12-17 (Reel) |
 | peinture/peinture-mur-rouge-vif-niches-blanches-ondulees.jpg | 2026-12-22 |
-| peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg | 2026-12-20; 2026-12-19 (story) |
+| peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg | 2026-12-20; 2026-12-19 (story); 2027-01-07 (Reel) |
 | peinture/peinture-portail-gris-anthracite-exterieur-maison.jpg | 2026-11-19 (Google) |
 | peinture/peinture-preparation-mur-enduit-ratissage-poutres-cuisine-ouverte.jpg | 2026-12-17 (Reel) |
-| peinture/peinture-salon-ancien-jaune-ocre-parquet-chevrons.jpg | 2026-12-28 (Google) |
+| peinture/peinture-salon-ancien-jaune-ocre-parquet-chevrons.jpg | 2026-12-28 (Google); 2027-01-07 (Reel) |
 | peinture/peinture-salon-blanc-cheminee-terre-cuite.jpg | 2026-11-26 (post note Google) |
-| peinture/peinture-salon-boiseries-blanches-cheminee-marbre-parquet.jpg | 2026-12-17 (Reel) |
+| peinture/peinture-salon-boiseries-blanches-cheminee-marbre-parquet.jpg | 2026-12-17 (Reel); 2026-12-25 (story) |
 | peinture/peinture-salon-haussmannien-cheminee-marbre-rose.jpg | 2026-11-29 (Reel pendant/après) |
 | peinture/peinture-salon-haussmannien-lumineux-moulures-parquet-point-de-hongrie.jpg | 2026-12-17 (Reel) |
 | peinture/peinture-salon-moulures-cheminee-placards-blancs.jpg | 2026-12-17 |
-| peinture/peinture-salon-soubassement-terracotta-fresque-carreaux-hexagonaux.jpg | 2026-12-29 |
+| peinture/peinture-salon-soubassement-terracotta-fresque-carreaux-hexagonaux.jpg | 2026-12-29; 2027-01-07 (Reel) |
 | placo/placo-allege-verriere-noire-reseaux-apparents.jpg | 2026-12-06 (Reel) |
 | placo/placo-arche-cloison-plaques-de-platre-wc.jpg |  |
 | placo/placo-arche-cloison-poutre-metallique.jpg | 2026-12-22 (Reel) |
@@ -87,7 +87,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | placo/placo-enduit-mur-sous-plafond-poutres-bois.jpg | 2026-12-15 (Reel) |
 | placo/placo-faux-plafond-courbe-cloison-angle.jpg | 2026-12-30 (Reel) |
 | placo/placo-faux-plafond-courbe-cloison-enduite.jpg | 2026-12-22 (Reel) |
-| placo/placo-faux-plafond-courbe-cloisons-grande-piece.jpg | 2026-11-21 (story) |
+| placo/placo-faux-plafond-courbe-cloisons-grande-piece.jpg | 2026-11-21 (story); 2026-12-30 (story) |
 | placo/placo-gaines-cloisons-porte-jaune-beton-brut.jpg |  |
 | placo/placo-habillage-mural-niches-reseaux.jpg | 2026-12-30 (Reel) |
 | placo/placo-meuble-tv-niches-sur-mesure.jpg | 2026-12-05 |
@@ -103,23 +103,24 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | placo/platrerie-faux-plafond-ossature-metallique-avant-plaques-de-platre.jpg | 2026-11-21 (Reel); 2026-12-22 (story) |
 | placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg | 2026-11-21 (Reel); 2026-12-22 (story) |
 | sols/parquet/parquet-chene-clair-piece-vide.jpg | 2026-11-25 (Reel) |
-| sols/parquet/parquet-chene-miel-piece-blanche.jpg | 2026-11-24 (story) |
+| sols/parquet/parquet-chene-miel-piece-blanche.jpg | 2026-11-24 (story); 2027-01-03 (Reel) |
 | sols/parquet/parquet-chene-naturel-murs-turquoise.jpg | 2026-12-13 (Reel) |
-| sols/parquet/parquet-chene-pose-colle-en-cours-lames-visibles.jpg | 2026-12-31 (Google) |
+| sols/parquet/parquet-chene-pose-colle-en-cours-lames-visibles.jpg | 2026-12-31 (Google); 2027-01-03 (Reel) |
 | sols/parquet/parquet-couloir-chene-clair-lumiere-naturelle.jpg | 2026-11-25 (Reel) |
 | sols/parquet/parquet-escalier-chene-naturel.jpg | 2026-11-24 |
 | sols/parquet/parquet-piece-lumineuse-mur-vert-olive.jpg | 2026-11-25 (Reel) |
 | sols/parquet/parquet-piece-murs-vert-fonce.jpg | 2026-11-25 (Reel) |
 | sols/parquet/sol-pvc-lames-bois-couloir-escalier.jpg | 2026-12-12 (story) |
-| sols/poncage-vitrification/poncage-vitrification-parquet-batons-rompus.jpg | 2026-12-28 |
+| sols/poncage-vitrification/poncage-vitrification-parquet-batons-rompus.jpg | 2026-12-28; 2027-01-03 (Reel) |
 | sols/poncage-vitrification/poncage-vitrification-parquet-chene-miel.jpg | 2026-11-30 (Google) |
 | sols/pvc-moquette/moquette-dalles-grises-bureaux-lumineux.jpg | 2026-12-17 (Google) |
 | sols/pvc-moquette/moquette-gris-chine-bureaux-blancs.jpg | 2026-12-06 (Reel) |
 | sols/pvc-moquette/sol-pvc-batons-rompus-couloir-vert-pale.jpg | 2026-12-08 |
 | sols/pvc-moquette/sol-pvc-dalles-effet-beton-gris.jpg | 2026-12-07 (story) |
 | sols/pvc-moquette/sol-pvc-lames-effet-bois-espace-bureaux.jpg | 2026-12-06 (Reel) |
-| sols/sol-ragreage-autolissant-couloir-appartement.jpg | 2026-12-14 (Google); 2026-12-21 (story) |
+| sols/sol-ragreage-autolissant-couloir-appartement.jpg | 2026-12-14 (Google); 2026-12-21 (story); 2027-01-03 (Reel) |
 | peinture/peinture-salon-haussmannien-cheminee-marbre-rose-preparation-ratissage.jpg | 2026-11-29 (Reel pendant/après) — photo PENDANT (préparation, ratissage) du même salon, envoyée par le gérant le 08/11 |
-| sinistre/sinistre-degat-des-eaux-plafond-avant-travaux.jpg | 2026-12-04 (Reel, story) — vraie photo AVANT (dégât des eaux), même pièce que les 2 suivantes |
+| sinistre/sinistre-degat-des-eaux-plafond-avant-travaux.jpg | 2026-12-04 (Reel, story) — vraie photo AVANT (dégât des eaux), même pièce que les 2 suivantes; 2027-01-04 (Google) |
 | sinistre/sinistre-degat-des-eaux-plafond-preparation-enduit.jpg | 2026-12-04 (Reel) — PENDANT (enduit, ratissage) |
 | sinistre/sinistre-degat-des-eaux-plafond-refait-apres.jpg | 2026-12-04 (Reel) — APRÈS (plafond refait) |
+| peinture/peinture-facade-boutique-renovee-vitrine-enseigne-floutee.jpg | 2027-01-04 (IG/FB, LinkedIn page) — enseigne floutée le 16/12 |
