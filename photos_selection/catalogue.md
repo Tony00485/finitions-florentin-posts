@@ -6,7 +6,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 
 | Photo | Déjà utilisée |
 |---|---|
-| carrelage-faience/carrelage-douche-etancheite-avant-pose-receveur.jpg |  |
+| carrelage-faience/carrelage-douche-etancheite-avant-pose-receveur.jpg | 2027-01-02 (story) |
 | carrelage-faience/carrelage-douche-faience-blanche-sol-terrazzo.jpg | 2026-12-09 (Reel) |
 | carrelage-faience/carrelage-douche-faience-bleue-verticale-niche.jpg | 2026-12-27 |
 | carrelage-faience/carrelage-douche-grise-niche-encastree.jpg | 2026-12-09 (Reel) |
@@ -19,7 +19,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | carrelage-faience/carrelage-mur-gris-grand-format-salle-de-bains.jpg | 2026-12-20 (Reel) |
 | carrelage-faience/carrelage-salle-de-bains-mosaique-blanche-baignoire.jpg | 2026-12-20 (Reel); 2026-12-27 (story) |
 | carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg | 2026-11-27 (story) |
-| carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg | 2026-12-11 (Reel) |
+| carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg | 2026-12-11 (Reel); 2027-01-11 (story) |
 | carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg | 2026-12-11 (Reel) |
 | carrelage-faience/carrelage-terrasse-dalles-sur-plots-effet-bois-maison.jpg | 2026-12-15; 2026-12-14 (story) |
 | carrelage-faience/carrelage-wc-marbre-grand-format-pose.jpg | 2026-12-11 (Reel) |
@@ -49,10 +49,10 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | papier-peint/papier-peint-geometrique-noir-beige-verriere.jpg | 2026-11-22 (story) |
 | papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg | 2026-11-29 (Reel); 2026-12-29 (story) |
 | papier-peint/papier-peint-panoramique-tropical-veranda-sol-gris.jpg | 2026-11-29 (Reel); 2027-01-07 (Google) |
-| papier-peint/papier-peint-paons-bleu-nuit-sous-escalier.jpg | 11/11/2026 (Google) |
+| papier-peint/papier-peint-paons-bleu-nuit-sous-escalier.jpg | 11/11/2026 (Google); 2027-01-09 (story) |
 | peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg | 2026-12-13 (Reel); 2026-12-20 (story); 2027-01-05 (Reel) |
 | peinture/peinture-cabinet-dentaire-mur-bleu-electrique.jpg | 2026-11-26; 2027-01-05 (Reel) |
-| peinture/peinture-couloir-bleu-marine-sol-carrelage.jpg | 2026-12-13 (Reel) |
+| peinture/peinture-couloir-bleu-marine-sol-carrelage.jpg | 2026-12-13 (Reel); 2027-01-06 (story) |
 | peinture/peinture-couloir-bleu-nuit-porte-integree.jpg | 2026-12-01 |
 | peinture/peinture-cuisine-bordeaux-ilot-central.jpg | 14/11/2026; 2027-01-07 (Reel) |
 | peinture/peinture-entree-arche-boiseries-parquet-chevrons.jpg | 2026-12-31 |
@@ -62,7 +62,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | peinture/peinture-facade-orange-terrasse-bois-lyon.jpg | 2026-11-19; 2026-11-19 (story) |
 | peinture/peinture-magasin-mur-orange-vif-eclairage-lineaire.jpg | 2026-12-19; 2027-01-05 (Reel) |
 | peinture/peinture-mur-arches-peintes-tons-doux.jpg | 2026-12-13 (Reel) |
-| peinture/peinture-mur-ratisse-lisse-salon-plafond-blanc.jpg | 2026-12-17 (Reel) |
+| peinture/peinture-mur-ratisse-lisse-salon-plafond-blanc.jpg | 2026-12-17 (Reel); 2027-01-04 (story) |
 | peinture/peinture-mur-rouge-vif-niches-blanches-ondulees.jpg | 2026-12-22 |
 | peinture/peinture-mur-vagues-terracotta-ocre-beige.jpg | 2026-12-20; 2026-12-19 (story); 2027-01-07 (Reel) |
 | peinture/peinture-portail-gris-anthracite-exterieur-maison.jpg | 2026-11-19 (Google) |
@@ -71,7 +71,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | peinture/peinture-salon-blanc-cheminee-terre-cuite.jpg | 2026-11-26 (post note Google) |
 | peinture/peinture-salon-boiseries-blanches-cheminee-marbre-parquet.jpg | 2026-12-17 (Reel); 2026-12-25 (story) |
 | peinture/peinture-salon-haussmannien-cheminee-marbre-rose.jpg | 2026-11-29 (Reel pendant/après) |
-| peinture/peinture-salon-haussmannien-lumineux-moulures-parquet-point-de-hongrie.jpg | 2026-12-17 (Reel) |
+| peinture/peinture-salon-haussmannien-lumineux-moulures-parquet-point-de-hongrie.jpg | 2026-12-17 (Reel); 2027-01-09 (IG/FB, LinkedIn page) |
 | peinture/peinture-salon-moulures-cheminee-placards-blancs.jpg | 2026-12-17 |
 | peinture/peinture-salon-soubassement-terracotta-fresque-carreaux-hexagonaux.jpg | 2026-12-29; 2027-01-07 (Reel) |
 | placo/placo-allege-verriere-noire-reseaux-apparents.jpg | 2026-12-06 (Reel) |
@@ -101,7 +101,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | placo/placo-salle-de-bains-plaques-hydrofuges-niches.jpg | 2026-12-09 (Reel) |
 | placo/platrerie-doublage-bandes-a-joints-fenetres-pret-a-peindre.jpg | 2026-11-28 (Reel) |
 | placo/platrerie-faux-plafond-ossature-metallique-avant-plaques-de-platre.jpg | 2026-11-21 (Reel); 2026-12-22 (story) |
-| placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg | 2026-11-21 (Reel); 2026-12-22 (story) |
+| placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg | 2026-11-21 (Reel); 2026-12-22 (story); 2027-01-11 (Google) |
 | sols/parquet/parquet-chene-clair-piece-vide.jpg | 2026-11-25 (Reel) |
 | sols/parquet/parquet-chene-miel-piece-blanche.jpg | 2026-11-24 (story); 2027-01-03 (Reel) |
 | sols/parquet/parquet-chene-naturel-murs-turquoise.jpg | 2026-12-13 (Reel) |
@@ -120,7 +120,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | sols/pvc-moquette/sol-pvc-lames-effet-bois-espace-bureaux.jpg | 2026-12-06 (Reel) |
 | sols/sol-ragreage-autolissant-couloir-appartement.jpg | 2026-12-14 (Google); 2026-12-21 (story); 2027-01-03 (Reel) |
 | peinture/peinture-salon-haussmannien-cheminee-marbre-rose-preparation-ratissage.jpg | 2026-11-29 (Reel pendant/après) — photo PENDANT (préparation, ratissage) du même salon, envoyée par le gérant le 08/11 |
-| sinistre/sinistre-degat-des-eaux-plafond-avant-travaux.jpg | 2026-12-04 (Reel, story) — vraie photo AVANT (dégât des eaux), même pièce que les 2 suivantes; 2027-01-04 (Google) |
+| sinistre/sinistre-degat-des-eaux-plafond-avant-travaux.jpg | 2026-12-04 (Reel, story) — vraie photo AVANT (dégât des eaux), même pièce que les 2 suivantes; 2027-01-04 (Google); 2027-01-08 (story AVANT/APRÈS) |
 | sinistre/sinistre-degat-des-eaux-plafond-preparation-enduit.jpg | 2026-12-04 (Reel) — PENDANT (enduit, ratissage) |
-| sinistre/sinistre-degat-des-eaux-plafond-refait-apres.jpg | 2026-12-04 (Reel) — APRÈS (plafond refait) |
+| sinistre/sinistre-degat-des-eaux-plafond-refait-apres.jpg | 2026-12-04 (Reel) — APRÈS (plafond refait); 2027-01-08 (story AVANT/APRÈS) |
 | peinture/peinture-facade-boutique-renovee-vitrine-enseigne-floutee.jpg | 2027-01-04 (IG/FB, LinkedIn page) — enseigne floutée le 16/12 |

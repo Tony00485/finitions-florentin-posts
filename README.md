@@ -250,3 +250,5 @@ NOTE 09/12 : planning vérifié (tous posts couverts jusqu'au 01/01/2027, aucun 
 
 NOTE 16/12 : posts, reels (3, 5, 7/01 à 20h), LinkedIn page et perso et Google programmés jusqu'au 08/01/2027 ; stories jusqu'au 01/01. Prochaine tâche : suite à partir du 09/01 (IG/FB déjà en place le 11/01).
 ENSEIGNE : photo peinture-facade-boutique-renovee-vitrine.jpg affiche le nom de la boutique ; utiliser uniquement la version « -enseigne-floutee ». Le post LinkedIn page du 13/12 est parti avec le nom lisible (signalé à Anthony).
+
+NOTE 23/12 : posts IG/FB, LinkedIn page et perso programmés jusqu'au 12/01/2027 (Google jusqu'au 11/01, reels 3/5/7/01 inchangés, aucun nouveau reel faute de paire PENDANT/APRÈS) ; stories jusqu'au 12/01 (sources/stories_2027-01-02_01-12.json). Prochaine tâche : suite à partir du 13/01 (Google jeudi 14/01).

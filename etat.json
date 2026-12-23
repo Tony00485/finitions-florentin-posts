@@ -1,6 +1,6 @@
 {
  "dernier_fond": "ciel",
- "programme_jusqu_au": "2027-01-08",
+ "programme_jusqu_au": "2027-01-12",
  "posts": [
   {
    "date": "2026-11-04",
@@ -726,5 +726,39 @@
    "01-04": "dégât des eaux",
    "01-07": "papier peint panoramique"
   }
+ },
+ "semaine_2027_01_09_12": {
+  "cree_le": "2026-12-23",
+  "igfb": {
+   "01-09": "photo salon ancien moulures (pierre)",
+   "01-10": "carte papier peint : préparer le mur (marine)",
+   "01-11": "photo douche faïence bleue (déjà en place)",
+   "01-12": "carte faux plafond, à quoi ça sert (pierre)"
+  },
+  "linkedin_page": "09 au 12/01, même sujet qu'IG/FB",
+  "linkedin_perso": {
+   "01-09": "4 erreurs avant de peindre (carte)",
+   "01-10": "cloison et bruit (carte)",
+   "01-11": "texte: finitions de peinture, mat/velours/satiné",
+   "01-12": "douche et étanchéité (carte)"
+  },
+  "google": {
+   "01-11": "faux plafond / plâtrerie Lyon 6e (photo faux plafond spots)"
+  },
+  "stories_18h": {
+   "01-02": "étanchéité (photo)",
+   "01-03": "un projet ? (carte)",
+   "01-04": "mur lisse (photo)",
+   "01-05": "douche vrai/faux (carte)",
+   "01-06": "couloir bleu marine (photo)",
+   "01-07": "cloison bruit (carte)",
+   "01-08": "dégât des eaux AVANT/APRÈS (split)",
+   "01-09": "papier peint bleu nuit (photo)",
+   "01-10": "mur lisse papier peint (carte)",
+   "01-11": "dalles pierre (photo)",
+   "01-12": "gaines faux plafond (carte)"
+  },
+  "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS) ; reels déjà en place : 3, 5, 7/01",
+  "verif": "Planning vérifié le 23/12 : aucun brouillon, tout en autoPublish. Prochaine tâche : suite à partir du 13/01 (IG/FB, LinkedIn page et perso), Google jeudi 14/01, stories à partir du 13/01."
  }
 }
