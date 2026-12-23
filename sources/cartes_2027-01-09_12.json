@@ -1,0 +1,11 @@
+[
+ {"out":"2027-01-09_photo_haussmannien","kind":"photo","theme":"pierre",
+  "photo":"photos_selection/peinture/peinture-salon-haussmannien-lumineux-moulures-parquet-point-de-hongrie.jpg","pos":"50% 50%",
+  "kick":"PEINTURE · APPARTEMENT ANCIEN","title":"Des moulures bien mises en valeur.","sub":"Réalisé par Finitions Florentin.","foot":"Peinture et finitions"},
+ {"out":"2027-01-10_n_papier_peint_mur","theme":"marine","kind":"numbers","kick":"PAPIER PEINT","title":"Avant la pose, le mur compte.",
+  "items":[["Un mur propre et sec","Sans poussière, sans graisse, sans humidité"],["Une surface lisse","Les défauts se rebouchent, puis se poncent"],["Un support préparé","Sous-couche ou impression, selon le support"]],
+  "foot":"Pose de papier peint"},
+ {"out":"2027-01-12_n_faux_plafond","theme":"pierre","kind":"tiles","kick":"PLÂTRERIE","title":"Un faux plafond, à quoi ça sert ?",
+  "items":[["Cacher","Gaines, réseaux et tuyaux"],["Éclairer","Des spots encastrés"],["Isoler","Un isolant peut y trouver place"],["Dessiner","Des formes sur mesure, même courbes"]],
+  "foot":"Plâtrerie sur mesure"}
+]
