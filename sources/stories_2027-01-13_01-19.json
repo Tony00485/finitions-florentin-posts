@@ -1,0 +1,9 @@
+[
+ {"out":"2027-01-13_story_cloison","kind":"card","theme":"marine","kick":"CLOISONS","title":"Du plâtre à la peinture.","sub":"Ossature, plaques, bandes, enduit, ponçage, sous-couche.","foot":"Plâtrerie sur mesure"},
+ {"out":"2027-01-14_story_carreaux","kind":"photo","theme":"ciel","photo":"photos_selection/carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg","pos":"50% 50%","paneltop":1230,"kick":"CARRELAGE","title":"Un sol à carreaux à motifs.","foot":"Carrelage et faïence"},
+ {"out":"2027-01-15_story_acces","kind":"card","theme":"pierre","kick":"AVANT LE CHANTIER","title":"Un accès dégagé, c'est plus simple.","sub":"Pensez aussi aux règles de l'immeuble.","foot":"Rénovation à Lyon"},
+ {"out":"2027-01-16_story_escalier","kind":"photo","theme":"blanc","photo":"photos_selection/sols/parquet/parquet-escalier-chene-naturel.jpg","pos":"50% 50%","paneltop":1230,"kick":"PARQUET","title":"Un escalier habillé de chêne.","foot":"Parquet et escaliers"},
+ {"out":"2027-01-17_story_couleur","kind":"card","theme":"blanc","kick":"COULEUR","title":"Une couleur se juge à plusieurs heures.","sub":"Testez-la sur le mur, le matin et le soir.","foot":"Peinture et finitions"},
+ {"out":"2027-01-18_story_wc","kind":"photo","theme":"ciel","photo":"photos_selection/carrelage-faience/carrelage-wc-marbre-grand-format-pose.jpg","pos":"50% 50%","paneltop":1230,"kick":"CARRELAGE","title":"Un WC en carrelage grand format.","foot":"Carrelage et faïence"},
+ {"out":"2027-01-19_story_geometrique","kind":"photo","theme":"pierre","photo":"photos_selection/papier-peint/papier-peint-geometrique-noir-beige-verriere.jpg","pos":"50% 50%","paneltop":1230,"kick":"PAPIER PEINT","title":"Un décor géométrique devant une verrière.","foot":"Pose de papier peint"}
+]

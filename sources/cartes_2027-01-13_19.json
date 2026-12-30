@@ -1,0 +1,23 @@
+[
+ {"out":"2027-01-13_photo_cloisons","kind":"photo","theme":"blanc",
+  "photo":"photos_selection/placo/placo-gaines-cloisons-porte-jaune-beton-brut.jpg","pos":"50% 45%",
+  "kick":"PLÂTRERIE","title":"Des cloisons avant la peinture.","sub":"Plaques de plâtre posées, avant enduit et finitions.","foot":"Plâtrerie sur mesure"},
+ {"out":"2027-01-14_n_finitions","theme":"ciel","kind":"tiles","kick":"PEINTURE","title":"Quelle finition choisir ?",
+  "items":[["Murs","Mat, velours ou satiné, selon le rendu voulu"],["Boiseries","Satiné, voire brillant"],["Plafonds","Mat, en général"],["Pièces humides","Une peinture adaptée à l'humidité"]],
+  "foot":"Peinture et finitions"},
+ {"out":"2027-01-15_n_avant_chantier","theme":"marine","kind":"numbers","kick":"AVANT LE CHANTIER","title":"Trois points à prévoir.",
+  "items":[["Un accès dégagé","Pour amener le matériel jusqu'à la pièce"],["Une pièce libre","Meubles déplacés ou à protéger, selon le chantier"],["Les règles de l'immeuble","Horaires, ascenseur, parties communes"]],
+  "foot":"Rénovation à Lyon"},
+ {"out":"2027-01-16_photo_joints","kind":"photo","theme":"pierre",
+  "photo":"photos_selection/carrelage-faience/faience-baignoire-metro-blanc-joints-fonces.jpg","pos":"50% 50%",
+  "kick":"FAÏENCE · SALLE DE BAINS","title":"Des joints foncés sur une faïence blanche.","sub":"Réalisé par Finitions Florentin.","foot":"Carrelage et faïence"},
+ {"out":"2027-01-17_photo_papier_peint","kind":"photo","theme":"blanc",
+  "photo":"photos_selection/papier-peint/papier-peint-art-deco-eventails-bleu-canard.jpg","pos":"50% 40%",
+  "kick":"PAPIER PEINT","title":"Un décor art déco sur fond vert sombre.","sub":"Réalisé par Finitions Florentin.","foot":"Pose de papier peint"},
+ {"out":"2027-01-18_n_etapes_cloison","theme":"pierre","kind":"numbers","kick":"PLÂTRERIE","title":"Une cloison, étape par étape.",
+  "items":[["Ossature","Les rails et montants qui portent les plaques"],["Plaques de plâtre","Fixées sur l'ossature"],["Bandes et enduit","Les joints sont traités, puis lissés"],["Ponçage et sous-couche","Le support est prêt à peindre"]],
+  "foot":"Plâtrerie sur mesure"},
+ {"out":"2027-01-19_photo_hydrofuge","kind":"photo","theme":"ciel",
+  "photo":"photos_selection/placo/placo-salle-de-bains-plaques-hydrofuges-bandes.jpg","pos":"50% 40%",
+  "kick":"PLÂTRERIE · SALLE DE BAINS","title":"Des plaques hydrofuges et leurs bandes à joints.","sub":"Réalisé par Finitions Florentin.","foot":"Plâtrerie et salle de bains"}
+]
