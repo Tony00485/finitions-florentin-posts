@@ -252,3 +252,5 @@ NOTE 16/12 : posts, reels (3, 5, 7/01 à 20h), LinkedIn page et perso et Google 
 ENSEIGNE : photo peinture-facade-boutique-renovee-vitrine.jpg affiche le nom de la boutique ; utiliser uniquement la version « -enseigne-floutee ». Le post LinkedIn page du 13/12 est parti avec le nom lisible (signalé à Anthony).
 
 NOTE 23/12 : posts IG/FB, LinkedIn page et perso programmés jusqu'au 12/01/2027 (Google jusqu'au 11/01, reels 3/5/7/01 inchangés, aucun nouveau reel faute de paire PENDANT/APRÈS) ; stories jusqu'au 12/01 (sources/stories_2027-01-02_01-12.json). Prochaine tâche : suite à partir du 13/01 (Google jeudi 14/01).
+
+NOTE 30/12 : posts IG/FB, LinkedIn page et perso, Google (14 et 18/01) et stories programmés jusqu'au 19/01/2027 (sources/cartes_2027-01-13_19.json, google_2027-01-14_18.json, stories_2027-01-13_01-19.json). Aucun nouveau reel faute de paire PENDANT/APRÈS. Attention : les anciennes images de images/ datant de novembre portent encore l'ancien numéro de téléphone : ne jamais les réutiliser (seules celles de 2027 et ig/ sont propres). Prochaine tâche : suite à partir du 20/01 (Google jeudi 21/01).

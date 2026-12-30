@@ -1,6 +1,6 @@
 {
  "dernier_fond": "ciel",
- "programme_jusqu_au": "2027-01-12",
+ "programme_jusqu_au": "2027-01-19",
  "posts": [
   {
    "date": "2026-11-04",
@@ -760,5 +760,42 @@
   },
   "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS) ; reels déjà en place : 3, 5, 7/01",
   "verif": "Planning vérifié le 23/12 : aucun brouillon, tout en autoPublish. Prochaine tâche : suite à partir du 13/01 (IG/FB, LinkedIn page et perso), Google jeudi 14/01, stories à partir du 13/01."
+ },
+ "semaine_2027_01_13_19": {
+  "cree_le": "2026-12-30",
+  "igfb": {
+   "01-13": "photo cloisons plaques de plâtre (blanc)",
+   "01-14": "carte finitions de peinture (ciel)",
+   "01-15": "carte avant le chantier, 3 points (marine)",
+   "01-16": "photo faïence blanche joints foncés (pierre)",
+   "01-17": "photo papier peint art déco vert sombre (blanc)",
+   "01-18": "carte cloison étape par étape (pierre)",
+   "01-19": "photo plaques hydrofuges salle de bains (ciel)"
+  },
+  "linkedin_page": "13 au 19/01, même sujet qu'IG/FB",
+  "linkedin_perso": {
+   "01-13": "carte faux plafond (reprise page 12/01)",
+   "01-14": "texte : un seul interlocuteur",
+   "01-15": "carte finitions (reprise page 14/01)",
+   "01-16": "photo cloisons (reprise page 13/01)",
+   "01-17": "texte : couleur à plusieurs heures",
+   "01-18": "photo faïence joints (reprise page 16/01)",
+   "01-19": "carte étapes cloison (reprise page 18/01)"
+  },
+  "google": {
+   "01-14": "douche à l'italienne carrelage Lyon 6e",
+   "01-18": "sol PVC bureaux Lyon"
+  },
+  "stories_18h": {
+   "01-13": "cloison (carte)",
+   "01-14": "carreaux à motifs (photo)",
+   "01-15": "accès dégagé (carte)",
+   "01-16": "escalier chêne (photo)",
+   "01-17": "couleur (carte)",
+   "01-18": "WC carrelage grand format (photo)",
+   "01-19": "papier peint géométrique (photo)"
+  },
+  "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS)",
+  "verif": "Planning vérifié le 30/12 : tout programmé jusqu'au 12/01, aucun brouillon. Prochaine tâche : suite à partir du 20/01 (Google jeudi 21/01 puis lundi 25/01 ; IG/FB, LinkedIn, stories dès le 20/01)."
  }
 }
