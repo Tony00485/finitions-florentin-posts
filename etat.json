@@ -1,6 +1,6 @@
 {
  "dernier_fond": "ciel",
- "programme_jusqu_au": "2027-01-19",
+ "programme_jusqu_au": "2027-02-11",
  "posts": [
   {
    "date": "2026-11-04",
@@ -797,5 +797,58 @@
   },
   "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS)",
   "verif": "Planning vérifié le 30/12 : tout programmé jusqu'au 12/01, aucun brouillon. Prochaine tâche : suite à partir du 20/01 (Google jeudi 21/01 puis lundi 25/01 ; IG/FB, LinkedIn, stories dès le 20/01)."
+ },
+ "semaine_2027_01_20_02_11": {
+  "cree_le": "2026-12-31",
+  "igfb": {
+   "01-20": "C sol/support (marine)",
+   "01-21": "P sol géométrique (pierre)",
+   "01-22": "P couloir bleu marine (blanc)",
+   "01-23": "C deux couches (ciel)",
+   "01-24": "P parquet couloir (marine)",
+   "01-25": "C reboucher/enduire (pierre)",
+   "01-26": "C peindre un plafond (blanc)",
+   "01-27": "P boiseries blanches (ciel)",
+   "01-28": "C joints carrelage (dégradé)",
+   "01-29": "P plafond isolé (pierre)",
+   "01-30": "P papier peint triangles (blanc)",
+   "01-31": "P douche niche (marine)",
+   "02-01": "C toile de verre (ciel)",
+   "02-02": "C raccord papier peint (pierre)",
+   "02-03": "P papier peint verrière (dégradé)",
+   "02-04": "C calepinage (blanc)",
+   "02-05": "P moquette bureaux (ciel)",
+   "02-06": "C peinture en dernier (marine)",
+   "02-07": "P accueil vert olive (pierre)",
+   "02-08": "C poncer/vitrifier parquet (blanc)",
+   "02-09": "C pièce peu lumineuse (ciel)",
+   "02-10": "P carrelage effet métal (marine)",
+   "02-11": "C dégât des eaux (pierre)"
+  },
+  "linkedin_page": "20/01 au 11/02, même sujet qu'IG/FB",
+  "linkedin_perso": {
+   "textes_seuls": [
+    "01-21 préparer ses projets en janvier",
+    "01-25 métiers qui se succèdent",
+    "01-29 particuliers et professionnels",
+    "02-01 chantier propre",
+    "02-05 qualifications et assurances",
+    "02-08 choisir une peinture (3 questions)",
+    "02-11 merci aux clients"
+   ],
+   "reprises": "01-20 art déco, 01-22 hydrofuge, 01-23 sol géométrique, 01-24 sols, 01-26 couloir bleu, 01-27 deux couches, 01-28 parquet, 01-30 reboucher, 01-31 plafond, 02-02 boiseries, 02-03 joints, 02-04 isolation, 02-06 triangles, 02-07 douche niche, 02-09 raccord, 02-10 verrière"
+  },
+  "google": {
+   "01-21": "peintre Lyon 6e",
+   "01-25": "papier peint",
+   "01-28": "carrelage salle de bains",
+   "02-01": "parquet",
+   "02-04": "isolation intérieure",
+   "02-08": "peinture de façade",
+   "02-11": "ragréage de sol"
+  },
+  "stories_18h": "20/01 au 11/02 (sources/stories_2027-01-20_02-11.json, ig/stories/w27/)",
+  "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS ; reel « Tu choisis laquelle » non fait cette fois)",
+  "verif": "Planning vérifié le 31/12/2026 : tout en autoPublish, aucun brouillon, aucun « artisan ». Prochaine tâche : suite à partir du 12/02 (Google lundi 15/02, jeudi 18/02)."
  }
 }
