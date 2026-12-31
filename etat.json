@@ -1,854 +1,873 @@
 {
- "dernier_fond": "ciel",
- "programme_jusqu_au": "2027-02-11",
- "posts": [
-  {
-   "date": "2026-11-04",
-   "image": "n_geant",
-   "sujet": "un seul interlocuteur",
-   "fond": "bleu"
-  },
-  {
-   "date": "2026-11-04",
-   "image": "ph_artdeco",
-   "sujet": "photo papier peint art déco (test du soir, publié : FB, IG, LinkedIn page 19h20, Google 19h15)",
-   "fond": "photo"
-  },
-  {
-   "date": "2026-11-05",
-   "image": "s1_jeu_finition",
-   "sujet": "finition par surface",
-   "fond": "blanc"
-  },
-  {
-   "date": "2026-11-06",
-   "image": "s1_ven_devis",
-   "sujet": "bon devis",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-11-07",
-   "image": "s1_sam_protection",
-   "sujet": "protection chantier",
-   "fond": "bleu"
-  },
-  {
-   "date": "2026-11-08",
-   "image": "s1_dim_souscouche",
-   "sujet": "sous-couche vrai/faux",
-   "fond": "pierre"
-  },
-  {
-   "date": "2026-11-09",
-   "image": "s1_lun_parevapeur",
-   "sujet": "pare-vapeur",
-   "fond": "bleu"
-  },
-  {
-   "date": "2026-11-12",
-   "image": "n_confiance",
-   "sujet": "qualifications et assurances",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-11-13",
-   "image": "n_histoire",
-   "sujet": "histoire",
-   "fond": "pierre"
-  },
-  {
-   "date": "2026-11-14",
-   "image": "ph_cuisine",
-   "sujet": "photo cuisine",
-   "fond": "photo"
-  },
-  {
-   "date": "2026-11-15",
-   "image": "n_placo_usages",
-   "sujet": "types de plaques",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-11-16",
-   "image": "n_placo_hydro",
-   "sujet": "hydrofuge et douche",
-   "fond": "pierre"
-  },
-  {
-   "date": "2026-11-19",
-   "image": "s2_decennale",
-   "sujet": "décennale",
-   "fond": "blanc"
-  },
-  {
-   "date": "2026-11-20",
-   "image": "n_metiers",
-   "sujet": "cinq métiers",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-11-21",
-   "image": "ph_courbe",
-   "sujet": "photo faux plafond courbe",
-   "fond": "photo"
-  },
-  {
-   "date": "2026-11-22",
-   "image": "n_isolants",
-   "sujet": "trois isolants",
-   "fond": "blanc"
-  },
-  {
-   "date": "2026-11-23",
-   "image": "n_dephasage",
-   "sujet": "déphasage",
-   "fond": "bleu"
-  },
-  {
-   "date": "2026-11-26",
-   "image": "n_engagements",
-   "sujet": "engagements",
-   "fond": "blanc"
-  },
-  {
-   "date": "2026-11-27",
-   "image": "s3_murs",
-   "sujet": "peinture murs A+",
-   "fond": "pierre"
-  },
-  {
-   "date": "2026-11-28",
-   "image": "ph_terracotta",
-   "sujet": "photo mur terracotta",
-   "fond": "photo"
-  },
-  {
-   "date": "2026-11-29",
-   "image": "s3_plafonds",
-   "sujet": "peinture plafonds",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-11-30",
-   "image": "s3_normes",
-   "sujet": "air intérieur COV",
-   "fond": "bleu"
-  },
-  {
-   "date": "2026-12-03",
-   "image": "n_cee",
-   "sujet": "CEE",
-   "fond": "blanc"
-  },
-  {
-   "date": "2026-12-04",
-   "image": "s3_sinistre",
-   "sujet": "dégât des eaux",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-12-05",
-   "image": "ph_feuillage",
-   "sujet": "photo papier peint feuillage",
-   "fond": "photo"
-  },
-  {
-   "date": "2026-12-06",
-   "image": "s3_plomb",
-   "sujet": "peinture au plomb",
-   "fond": "pierre"
-  },
-  {
-   "date": "2026-12-07",
-   "image": "s2_laque_pourquoi",
-   "sujet": "laque boiseries",
-   "fond": "ciel"
-  },
-  {
-   "date": "2026-12-10",
-   "image": "n_humidite",
-   "sujet": "vrai ou faux : repeindre sur une tache d'humidité",
-   "fond": "blanc"
-  },
-  {
-   "date": "2026-12-11",
-   "image": "n_couleur",
-   "sujet": "bien choisir sa couleur",
-   "fond": "bleu"
-  },
-  {
-   "date": "2026-12-12",
-   "image": "ph_arches",
-   "sujet": "photo arches peintes",
-   "fond": "photo"
-  },
-  {
-   "date": "2026-12-13",
-   "image": "n_bandes",
-   "sujet": "bandes à joints",
-   "fond": "pierre"
-  },
-  {
-   "date": "2026-12-14",
-   "image": "n_avant_devis",
-   "sujet": "avant le devis",
-   "fond": "ciel"
-  }
- ],
- "non_utilise": [
-  "n_etapes (déroulement du chantier)"
- ],
- "perso_linkedin": {
-  "2026-12-15": "peinture en dernier dans le planning (texte seul)",
-  "2026-12-16": "bandes à joints (carte n_bandes)"
- },
- "nouveau_depart": {
-  "date": "2026-11-05",
-  "programme_jusqu_au": "2026-11-16",
+  "dernier_fond": "ciel",
+  "programme_jusqu_au": "2027-02-14",
   "posts": [
-   {
-    "date": "2026-11-06",
-    "image": "lancement",
-    "sujet": "lancement carrousel 5 métiers"
-   },
-   {
-    "date": "2026-11-07",
-    "image": "ph_protection",
-    "sujet": "protection chantier (photo bâche)"
-   },
-   {
-    "date": "2026-11-08",
-    "image": "n_souscouche",
-    "sujet": "sous-couche idée reçue"
-   },
-   {
-    "date": "2026-11-09",
-    "image": "n_parevapeur",
-    "sujet": "pare-vapeur"
-   },
-   {
-    "date": "2026-11-10",
-    "image": "n_devis",
-    "sujet": "bon devis"
-   },
-   {
-    "date": "2026-11-11",
-    "image": "ph_artdeco",
-    "sujet": "papier peint art déco (photo)"
-   },
-   {
-    "date": "2026-11-12",
-    "image": "n_confiance",
-    "sujet": "qualifications et assurances"
-   },
-   {
-    "date": "2026-11-13",
-    "image": "n_histoire",
-    "sujet": "histoire de l'entreprise"
-   },
-   {
-    "date": "2026-11-14",
-    "image": "ph_cuisine",
-    "sujet": "photo cuisine bordeaux"
-   },
-   {
-    "date": "2026-11-15",
-    "image": "n_placo_usages",
-    "sujet": "types de plaques"
-   },
-   {
-    "date": "2026-11-16",
-    "image": "n_placo_hydro",
-    "sujet": "hydrofuge et douche"
-   }
+    {
+      "date": "2026-11-04",
+      "image": "n_geant",
+      "sujet": "un seul interlocuteur",
+      "fond": "bleu"
+    },
+    {
+      "date": "2026-11-04",
+      "image": "ph_artdeco",
+      "sujet": "photo papier peint art déco (test du soir, publié : FB, IG, LinkedIn page 19h20, Google 19h15)",
+      "fond": "photo"
+    },
+    {
+      "date": "2026-11-05",
+      "image": "s1_jeu_finition",
+      "sujet": "finition par surface",
+      "fond": "blanc"
+    },
+    {
+      "date": "2026-11-06",
+      "image": "s1_ven_devis",
+      "sujet": "bon devis",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-11-07",
+      "image": "s1_sam_protection",
+      "sujet": "protection chantier",
+      "fond": "bleu"
+    },
+    {
+      "date": "2026-11-08",
+      "image": "s1_dim_souscouche",
+      "sujet": "sous-couche vrai/faux",
+      "fond": "pierre"
+    },
+    {
+      "date": "2026-11-09",
+      "image": "s1_lun_parevapeur",
+      "sujet": "pare-vapeur",
+      "fond": "bleu"
+    },
+    {
+      "date": "2026-11-12",
+      "image": "n_confiance",
+      "sujet": "qualifications et assurances",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-11-13",
+      "image": "n_histoire",
+      "sujet": "histoire",
+      "fond": "pierre"
+    },
+    {
+      "date": "2026-11-14",
+      "image": "ph_cuisine",
+      "sujet": "photo cuisine",
+      "fond": "photo"
+    },
+    {
+      "date": "2026-11-15",
+      "image": "n_placo_usages",
+      "sujet": "types de plaques",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-11-16",
+      "image": "n_placo_hydro",
+      "sujet": "hydrofuge et douche",
+      "fond": "pierre"
+    },
+    {
+      "date": "2026-11-19",
+      "image": "s2_decennale",
+      "sujet": "décennale",
+      "fond": "blanc"
+    },
+    {
+      "date": "2026-11-20",
+      "image": "n_metiers",
+      "sujet": "cinq métiers",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-11-21",
+      "image": "ph_courbe",
+      "sujet": "photo faux plafond courbe",
+      "fond": "photo"
+    },
+    {
+      "date": "2026-11-22",
+      "image": "n_isolants",
+      "sujet": "trois isolants",
+      "fond": "blanc"
+    },
+    {
+      "date": "2026-11-23",
+      "image": "n_dephasage",
+      "sujet": "déphasage",
+      "fond": "bleu"
+    },
+    {
+      "date": "2026-11-26",
+      "image": "n_engagements",
+      "sujet": "engagements",
+      "fond": "blanc"
+    },
+    {
+      "date": "2026-11-27",
+      "image": "s3_murs",
+      "sujet": "peinture murs A+",
+      "fond": "pierre"
+    },
+    {
+      "date": "2026-11-28",
+      "image": "ph_terracotta",
+      "sujet": "photo mur terracotta",
+      "fond": "photo"
+    },
+    {
+      "date": "2026-11-29",
+      "image": "s3_plafonds",
+      "sujet": "peinture plafonds",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-11-30",
+      "image": "s3_normes",
+      "sujet": "air intérieur COV",
+      "fond": "bleu"
+    },
+    {
+      "date": "2026-12-03",
+      "image": "n_cee",
+      "sujet": "CEE",
+      "fond": "blanc"
+    },
+    {
+      "date": "2026-12-04",
+      "image": "s3_sinistre",
+      "sujet": "dégât des eaux",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-12-05",
+      "image": "ph_feuillage",
+      "sujet": "photo papier peint feuillage",
+      "fond": "photo"
+    },
+    {
+      "date": "2026-12-06",
+      "image": "s3_plomb",
+      "sujet": "peinture au plomb",
+      "fond": "pierre"
+    },
+    {
+      "date": "2026-12-07",
+      "image": "s2_laque_pourquoi",
+      "sujet": "laque boiseries",
+      "fond": "ciel"
+    },
+    {
+      "date": "2026-12-10",
+      "image": "n_humidite",
+      "sujet": "vrai ou faux : repeindre sur une tache d'humidité",
+      "fond": "blanc"
+    },
+    {
+      "date": "2026-12-11",
+      "image": "n_couleur",
+      "sujet": "bien choisir sa couleur",
+      "fond": "bleu"
+    },
+    {
+      "date": "2026-12-12",
+      "image": "ph_arches",
+      "sujet": "photo arches peintes",
+      "fond": "photo"
+    },
+    {
+      "date": "2026-12-13",
+      "image": "n_bandes",
+      "sujet": "bandes à joints",
+      "fond": "pierre"
+    },
+    {
+      "date": "2026-12-14",
+      "image": "n_avant_devis",
+      "sujet": "avant le devis",
+      "fond": "ciel"
+    }
   ],
-  "google": [
-   {
-    "date": "2026-11-06",
-    "sujet": "présentation peintre plâtrier Lyon 6e"
-   },
-   {
-    "date": "2026-11-09",
-    "sujet": "isolation intérieure Lyon RGE"
-   },
-   {
-    "date": "2026-11-11",
-    "sujet": "pose papier peint Lyon"
-   },
-   {
-    "date": "2026-11-13",
-    "sujet": "artisan qualifié Qualibat RGE"
-   },
-   {
-    "date": "2026-11-16",
-    "sujet": "quelle plaque de plâtre"
-   }
-  ]
- },
- "plan_1711_0101": {
-  "cree_le": "2026-11-08",
-  "programme_jusqu_au": "2027-01-01",
-  "statut": "PUBLICATION AUTOMATIQUE (draft:false) depuis le 08/11/2026, consigne du gérant",
-  "source": "sources/plan_1711_0101.py",
-  "posts": [
-   {
-    "date": "2026-11-17",
-    "sujet": "Douche en mosaïque hexagonale avec banc intégré, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-18",
-    "sujet": "Carte Finitions Florentin : demandez l'attestation décennale avant de signer.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-19",
-    "sujet": "Façade peinte en orange donnant sur une terrasse en bois, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-20",
-    "sujet": "Carte Finitions Florentin : plusieurs métiers, une seule entreprise.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-21",
-    "sujet": "Vidéo avant/après d'un faux plafond à spots.",
-    "type": "reel",
-    "reel": "faux_plafond"
-   },
-   {
-    "date": "2026-11-22",
-    "sujet": "Mur recouvert d'un papier peint feuillage vert foncé, posé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-23",
-    "sujet": "Carte Finitions Florentin : trois isolants, trois atouts.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-24",
-    "sujet": "Escalier habillé de chêne naturel, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-25",
-    "sujet": "Carte Finitions Florentin : l'isolant sert aussi en été, le déphasage.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-26",
-    "sujet": "Cabinet dentaire avec un mur peint en bleu, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-27",
-    "sujet": "Carte Finitions Florentin : nos engagements sur chaque chantier.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-28",
-    "sujet": "Vidéo des étapes d'une isolation intérieure jusqu'au doublage prêt à peindre.",
-    "type": "reel",
-    "reel": "isolation_doublage"
-   },
-   {
-    "date": "2026-11-29",
-    "sujet": "Salon haussmannien lumineux avec cheminée et parquet, repeint par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-11-30",
-    "sujet": "Carte Finitions Florentin : des peintures classées A+, teneur en COV.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-01",
-    "sujet": "Couloir peint en bleu nuit avec porte dans la même teinte, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-02",
-    "sujet": "Carte Finitions Florentin : le dossier CEE, on s'en occupe.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-03",
-    "sujet": "Douche carrelée aux tons pierre avec receveur assorti, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-04",
-    "sujet": "Carte Finitions Florentin : après un dégât des eaux, les bons réflexes.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-05",
-    "sujet": "Meuble TV avec niches réalisé en plaques de plâtre, en cours de chantier, par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-06",
-    "sujet": "Fresque murale feuillage aux tons terracotta sous des poutres anciennes, posée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-07",
-    "sujet": "Carte Finitions Florentin : pourquoi une laque pour les boiseries ?",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-08",
-    "sujet": "Couloir avec sol posé en bâtons rompus et murs vert pâle, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-09",
-    "sujet": "Carte Finitions Florentin : repeindre suffit sur une tache d'humidité ? Non.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-10",
-    "sujet": "Cuisine avec crédence en faïence verte et sol en carreaux de ciment, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-11",
-    "sujet": "Carte Finitions Florentin : bien choisir sa couleur de peinture.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-12",
-    "sujet": "Cloison courbe blanche le long d'un escalier en chêne, porte bleu canard, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-13",
-    "sujet": "Devanture d'une boutique de vêtements repeinte par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-14",
-    "sujet": "Carte Finitions Florentin : à quoi servent les bandes à joints ?",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-15",
-    "sujet": "Terrasse en dalles effet bois posées sur plots devant une maison, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-16",
-    "sujet": "Carte Finitions Florentin : ce que nous regardons pour chiffrer un devis.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-17",
-    "sujet": "Salon avec moulures, placards blancs et cheminée, repeint par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-18",
-    "sujet": "Carte Finitions Florentin : peinture au plomb, les repères.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-19",
-    "sujet": "Boutique de vêtements avec un mur peint en orange vif, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-20",
-    "sujet": "Mur peint en vagues terracotta, ocre et beige, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-21",
-    "sujet": "Carte Finitions Florentin : avant le revêtement, un sol plan.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-22",
-    "sujet": "Mur rouge vif avec niches blanches aux formes ondulées, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-23",
-    "sujet": "Carte Finitions Florentin : votre chantier étape par étape.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-24",
-    "sujet": "Carte Finitions Florentin : belles fêtes de fin d'année.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-25",
-    "sujet": "Rotonde habillée d'un revêtement doré texturé avec porte cintrée, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-26",
-    "sujet": "Espace pause de bureaux aux murs orange terracotta et crédence verte, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-27",
-    "sujet": "Douche en faïence bleue posée à la verticale avec niche, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-28",
-    "sujet": "Parquet ancien en bâtons rompus poncé et vitrifié, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-29",
-    "sujet": "Salon avec soubassement terracotta et fresque murale, réalisé par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-30",
-    "sujet": "Bibliothèque à niches en plaques de plâtre en cours de chantier, réalisée par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2026-12-31",
-    "sujet": "Entrée avec arche, boiseries et parquet en chevrons, repeinte par Finitions Florentin.",
-    "type": "image",
-    "reel": null
-   },
-   {
-    "date": "2027-01-01",
-    "sujet": "Carte Finitions Florentin : bonne année 2027.",
-    "type": "image",
-    "reel": null
-   }
+  "non_utilise": [
+    "n_etapes (déroulement du chantier)"
   ],
-  "google": [
-   {
-    "date": "2026-11-19",
-    "sujet": "Portail peint en gris anthracite par Finitions Florentin."
-   },
-   {
-    "date": "2026-11-23",
-    "sujet": "Isolation des rampants en laine de verre sur ossature métallique."
-   },
-   {
-    "date": "2026-11-26",
-    "sujet": "Cloison avec allège et verrière noire dans des bureaux, réalisée par Finitions Florentin."
-   },
-   {
-    "date": "2026-11-30",
-    "sujet": "Parquet poncé et vitrifié, teinte miel, réalisé par Finitions Florentin."
-   },
-   {
-    "date": "2026-12-03",
-    "sujet": "Douche carrelée grise avec receveur extra-plat, réalisée par Finitions Florentin."
-   },
-   {
-    "date": "2026-12-07",
-    "sujet": "Couloir en chantier avec arche et cloisons en plaques de plâtre."
-   },
-   {
-    "date": "2026-12-10",
-    "sujet": "Pièce finie avec faux plafond et spots encastrés."
-   },
-   {
-    "date": "2026-12-14",
-    "sujet": "Couloir d'appartement avec ragréage autolissant."
-   },
-   {
-    "date": "2026-12-17",
-    "sujet": "Bureaux lumineux avec moquette en dalles grises."
-   },
-   {
-    "date": "2026-12-21",
-    "sujet": "Mur isolé par l'intérieur autour d'une fenêtre, en cours de chantier."
-   },
-   {
-    "date": "2026-12-24",
-    "sujet": "Carte Finitions Florentin : belles fêtes de fin d'année."
-   },
-   {
-    "date": "2026-12-28",
-    "sujet": "Salon ancien repeint en jaune ocre avec parquet en chevrons."
-   },
-   {
-    "date": "2026-12-31",
-    "sujet": "Pose de parquet en chêne en cours."
-   },
-   {
-    "date": "2027-01-01",
-    "sujet": "Carte Finitions Florentin : bonne année 2027."
-   }
-  ],
-  "reels_utilises": [
-   "faux_plafond (21/11)",
-   "isolation_doublage (28/11)"
-  ],
-  "stories_programmees_jusqu_au": "2027-01-01",
-  "stories_26_11_02_12": {
-   "source": "sources/stories_2026-11-26_12-02.json",
-   "sujets": [
-    "26/11 pros (carte)",
-    "27/11 carreaux à motifs (photo)",
-    "28/11 étapes isolation (carte)",
-    "29/11 fresque papier peint (photo)",
-    "30/11 murs/plafonds/boiseries (carte)",
-    "01/12 couleur couloir (carte)",
-    "02/12 douche mosaïque (photo)"
-   ]
+  "perso_linkedin": {
+    "2026-12-15": "peinture en dernier dans le planning (texte seul)",
+    "2026-12-16": "bandes à joints (carte n_bandes)"
   },
-  "stories_03_12_09_12": {
-   "source": "sources/stories_2026-12-03_12-09.json",
-   "sujets": [
-    "03/12 CEE (carte)",
-    "04/12 avant/après dégât des eaux (split)",
-    "05/12 bandes à joints plafond à caissons (photo)",
-    "06/12 bureaux un seul interlocuteur (carte)",
-    "07/12 sol PVC effet béton (photo)",
-    "08/12 tache d'humidité (carte)",
-    "09/12 marches carrelées (photo)"
-   ]
+  "nouveau_depart": {
+    "date": "2026-11-05",
+    "programme_jusqu_au": "2026-11-16",
+    "posts": [
+      {
+        "date": "2026-11-06",
+        "image": "lancement",
+        "sujet": "lancement carrousel 5 métiers"
+      },
+      {
+        "date": "2026-11-07",
+        "image": "ph_protection",
+        "sujet": "protection chantier (photo bâche)"
+      },
+      {
+        "date": "2026-11-08",
+        "image": "n_souscouche",
+        "sujet": "sous-couche idée reçue"
+      },
+      {
+        "date": "2026-11-09",
+        "image": "n_parevapeur",
+        "sujet": "pare-vapeur"
+      },
+      {
+        "date": "2026-11-10",
+        "image": "n_devis",
+        "sujet": "bon devis"
+      },
+      {
+        "date": "2026-11-11",
+        "image": "ph_artdeco",
+        "sujet": "papier peint art déco (photo)"
+      },
+      {
+        "date": "2026-11-12",
+        "image": "n_confiance",
+        "sujet": "qualifications et assurances"
+      },
+      {
+        "date": "2026-11-13",
+        "image": "n_histoire",
+        "sujet": "histoire de l'entreprise"
+      },
+      {
+        "date": "2026-11-14",
+        "image": "ph_cuisine",
+        "sujet": "photo cuisine bordeaux"
+      },
+      {
+        "date": "2026-11-15",
+        "image": "n_placo_usages",
+        "sujet": "types de plaques"
+      },
+      {
+        "date": "2026-11-16",
+        "image": "n_placo_hydro",
+        "sujet": "hydrofuge et douche"
+      }
+    ],
+    "google": [
+      {
+        "date": "2026-11-06",
+        "sujet": "présentation peintre plâtrier Lyon 6e"
+      },
+      {
+        "date": "2026-11-09",
+        "sujet": "isolation intérieure Lyon RGE"
+      },
+      {
+        "date": "2026-11-11",
+        "sujet": "pose papier peint Lyon"
+      },
+      {
+        "date": "2026-11-13",
+        "sujet": "artisan qualifié Qualibat RGE"
+      },
+      {
+        "date": "2026-11-16",
+        "sujet": "quelle plaque de plâtre"
+      }
+    ]
   },
-  "stories_10_12_16_12": {
-   "source": "sources/stories_2026-12-10_12-16.json",
-   "sujets": [
-    "10/12 plaques sur mesure (carte)",
-    "11/12 tester la teinte (carte)",
-    "12/12 sol effet bois jusqu'aux marches (photo)",
-    "13/12 vous oseriez laquelle (carte)",
-    "14/12 terrasse dalles sur plots (photo)",
-    "15/12 bandes à joints (carte)",
-    "16/12 un projet ? devis (carte)"
-   ]
+  "plan_1711_0101": {
+    "cree_le": "2026-11-08",
+    "programme_jusqu_au": "2027-01-01",
+    "statut": "PUBLICATION AUTOMATIQUE (draft:false) depuis le 08/11/2026, consigne du gérant",
+    "source": "sources/plan_1711_0101.py",
+    "posts": [
+      {
+        "date": "2026-11-17",
+        "sujet": "Douche en mosaïque hexagonale avec banc intégré, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-18",
+        "sujet": "Carte Finitions Florentin : demandez l'attestation décennale avant de signer.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-19",
+        "sujet": "Façade peinte en orange donnant sur une terrasse en bois, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-20",
+        "sujet": "Carte Finitions Florentin : plusieurs métiers, une seule entreprise.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-21",
+        "sujet": "Vidéo avant/après d'un faux plafond à spots.",
+        "type": "reel",
+        "reel": "faux_plafond"
+      },
+      {
+        "date": "2026-11-22",
+        "sujet": "Mur recouvert d'un papier peint feuillage vert foncé, posé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-23",
+        "sujet": "Carte Finitions Florentin : trois isolants, trois atouts.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-24",
+        "sujet": "Escalier habillé de chêne naturel, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-25",
+        "sujet": "Carte Finitions Florentin : l'isolant sert aussi en été, le déphasage.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-26",
+        "sujet": "Cabinet dentaire avec un mur peint en bleu, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-27",
+        "sujet": "Carte Finitions Florentin : nos engagements sur chaque chantier.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-28",
+        "sujet": "Vidéo des étapes d'une isolation intérieure jusqu'au doublage prêt à peindre.",
+        "type": "reel",
+        "reel": "isolation_doublage"
+      },
+      {
+        "date": "2026-11-29",
+        "sujet": "Salon haussmannien lumineux avec cheminée et parquet, repeint par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-11-30",
+        "sujet": "Carte Finitions Florentin : des peintures classées A+, teneur en COV.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-01",
+        "sujet": "Couloir peint en bleu nuit avec porte dans la même teinte, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-02",
+        "sujet": "Carte Finitions Florentin : le dossier CEE, on s'en occupe.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-03",
+        "sujet": "Douche carrelée aux tons pierre avec receveur assorti, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-04",
+        "sujet": "Carte Finitions Florentin : après un dégât des eaux, les bons réflexes.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-05",
+        "sujet": "Meuble TV avec niches réalisé en plaques de plâtre, en cours de chantier, par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-06",
+        "sujet": "Fresque murale feuillage aux tons terracotta sous des poutres anciennes, posée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-07",
+        "sujet": "Carte Finitions Florentin : pourquoi une laque pour les boiseries ?",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-08",
+        "sujet": "Couloir avec sol posé en bâtons rompus et murs vert pâle, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-09",
+        "sujet": "Carte Finitions Florentin : repeindre suffit sur une tache d'humidité ? Non.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-10",
+        "sujet": "Cuisine avec crédence en faïence verte et sol en carreaux de ciment, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-11",
+        "sujet": "Carte Finitions Florentin : bien choisir sa couleur de peinture.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-12",
+        "sujet": "Cloison courbe blanche le long d'un escalier en chêne, porte bleu canard, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-13",
+        "sujet": "Devanture d'une boutique de vêtements repeinte par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-14",
+        "sujet": "Carte Finitions Florentin : à quoi servent les bandes à joints ?",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-15",
+        "sujet": "Terrasse en dalles effet bois posées sur plots devant une maison, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-16",
+        "sujet": "Carte Finitions Florentin : ce que nous regardons pour chiffrer un devis.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-17",
+        "sujet": "Salon avec moulures, placards blancs et cheminée, repeint par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-18",
+        "sujet": "Carte Finitions Florentin : peinture au plomb, les repères.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-19",
+        "sujet": "Boutique de vêtements avec un mur peint en orange vif, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-20",
+        "sujet": "Mur peint en vagues terracotta, ocre et beige, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-21",
+        "sujet": "Carte Finitions Florentin : avant le revêtement, un sol plan.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-22",
+        "sujet": "Mur rouge vif avec niches blanches aux formes ondulées, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-23",
+        "sujet": "Carte Finitions Florentin : votre chantier étape par étape.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-24",
+        "sujet": "Carte Finitions Florentin : belles fêtes de fin d'année.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-25",
+        "sujet": "Rotonde habillée d'un revêtement doré texturé avec porte cintrée, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-26",
+        "sujet": "Espace pause de bureaux aux murs orange terracotta et crédence verte, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-27",
+        "sujet": "Douche en faïence bleue posée à la verticale avec niche, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-28",
+        "sujet": "Parquet ancien en bâtons rompus poncé et vitrifié, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-29",
+        "sujet": "Salon avec soubassement terracotta et fresque murale, réalisé par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-30",
+        "sujet": "Bibliothèque à niches en plaques de plâtre en cours de chantier, réalisée par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2026-12-31",
+        "sujet": "Entrée avec arche, boiseries et parquet en chevrons, repeinte par Finitions Florentin.",
+        "type": "image",
+        "reel": null
+      },
+      {
+        "date": "2027-01-01",
+        "sujet": "Carte Finitions Florentin : bonne année 2027.",
+        "type": "image",
+        "reel": null
+      }
+    ],
+    "google": [
+      {
+        "date": "2026-11-19",
+        "sujet": "Portail peint en gris anthracite par Finitions Florentin."
+      },
+      {
+        "date": "2026-11-23",
+        "sujet": "Isolation des rampants en laine de verre sur ossature métallique."
+      },
+      {
+        "date": "2026-11-26",
+        "sujet": "Cloison avec allège et verrière noire dans des bureaux, réalisée par Finitions Florentin."
+      },
+      {
+        "date": "2026-11-30",
+        "sujet": "Parquet poncé et vitrifié, teinte miel, réalisé par Finitions Florentin."
+      },
+      {
+        "date": "2026-12-03",
+        "sujet": "Douche carrelée grise avec receveur extra-plat, réalisée par Finitions Florentin."
+      },
+      {
+        "date": "2026-12-07",
+        "sujet": "Couloir en chantier avec arche et cloisons en plaques de plâtre."
+      },
+      {
+        "date": "2026-12-10",
+        "sujet": "Pièce finie avec faux plafond et spots encastrés."
+      },
+      {
+        "date": "2026-12-14",
+        "sujet": "Couloir d'appartement avec ragréage autolissant."
+      },
+      {
+        "date": "2026-12-17",
+        "sujet": "Bureaux lumineux avec moquette en dalles grises."
+      },
+      {
+        "date": "2026-12-21",
+        "sujet": "Mur isolé par l'intérieur autour d'une fenêtre, en cours de chantier."
+      },
+      {
+        "date": "2026-12-24",
+        "sujet": "Carte Finitions Florentin : belles fêtes de fin d'année."
+      },
+      {
+        "date": "2026-12-28",
+        "sujet": "Salon ancien repeint en jaune ocre avec parquet en chevrons."
+      },
+      {
+        "date": "2026-12-31",
+        "sujet": "Pose de parquet en chêne en cours."
+      },
+      {
+        "date": "2027-01-01",
+        "sujet": "Carte Finitions Florentin : bonne année 2027."
+      }
+    ],
+    "reels_utilises": [
+      "faux_plafond (21/11)",
+      "isolation_doublage (28/11)"
+    ],
+    "stories_programmees_jusqu_au": "2027-01-01",
+    "stories_26_11_02_12": {
+      "source": "sources/stories_2026-11-26_12-02.json",
+      "sujets": [
+        "26/11 pros (carte)",
+        "27/11 carreaux à motifs (photo)",
+        "28/11 étapes isolation (carte)",
+        "29/11 fresque papier peint (photo)",
+        "30/11 murs/plafonds/boiseries (carte)",
+        "01/12 couleur couloir (carte)",
+        "02/12 douche mosaïque (photo)"
+      ]
+    },
+    "stories_03_12_09_12": {
+      "source": "sources/stories_2026-12-03_12-09.json",
+      "sujets": [
+        "03/12 CEE (carte)",
+        "04/12 avant/après dégât des eaux (split)",
+        "05/12 bandes à joints plafond à caissons (photo)",
+        "06/12 bureaux un seul interlocuteur (carte)",
+        "07/12 sol PVC effet béton (photo)",
+        "08/12 tache d'humidité (carte)",
+        "09/12 marches carrelées (photo)"
+      ]
+    },
+    "stories_10_12_16_12": {
+      "source": "sources/stories_2026-12-10_12-16.json",
+      "sujets": [
+        "10/12 plaques sur mesure (carte)",
+        "11/12 tester la teinte (carte)",
+        "12/12 sol effet bois jusqu'aux marches (photo)",
+        "13/12 vous oseriez laquelle (carte)",
+        "14/12 terrasse dalles sur plots (photo)",
+        "15/12 bandes à joints (carte)",
+        "16/12 un projet ? devis (carte)"
+      ]
+    },
+    "stories_17_12_24_12": {
+      "source": "sources/stories_2026-12-17_12-24.json",
+      "sujets": [
+        "17/12 mur lisse avant la 1re couche (carte)",
+        "18/12 logement d'avant 1949 / plomb (carte)",
+        "19/12 vagues terracotta (photo)",
+        "20/12 accueil vert olive locaux pros (photo)",
+        "21/12 ragréage sol plan (photo)",
+        "22/12 PENDANT/APRÈS faux plafond à spots (split)",
+        "23/12 revêtement doré (carte)",
+        "24/12 belles fêtes de fin d'année (carte)"
+      ]
+    },
+    "stories_25_12_01_01": {
+      "source": "sources/stories_2026-12-25_01-01.json",
+      "sujets": [
+        "25/12 boiseries blanches",
+        "26/12 dossier CEE",
+        "27/12 mosaïque blanche",
+        "28/12 rénover un parquet",
+        "29/12 papier peint relief",
+        "30/12 faux plafond courbe",
+        "31/12 merci 2026",
+        "01/01 bonne année"
+      ]
+    }
   },
-  "stories_17_12_24_12": {
-   "source": "sources/stories_2026-12-17_12-24.json",
-   "sujets": [
-    "17/12 mur lisse avant la 1re couche (carte)",
-    "18/12 logement d'avant 1949 / plomb (carte)",
-    "19/12 vagues terracotta (photo)",
-    "20/12 accueil vert olive locaux pros (photo)",
-    "21/12 ragréage sol plan (photo)",
-    "22/12 PENDANT/APRÈS faux plafond à spots (split)",
-    "23/12 revêtement doré (carte)",
-    "24/12 belles fêtes de fin d'année (carte)"
-   ]
+  "verif_2026_12_09": "Planning vérifié dans Metricool : posts IG/FB, LinkedIn page, LinkedIn perso et Google couverts jusqu'au 01/01/2027 (aucun brouillon). Stories ajoutées 17-24/12.",
+  "semaine_2027_01_02_08": {
+    "igfb_cartes": {
+      "01-03": "erreurs avant de peindre (pierre)",
+      "01-05": "douche et étanchéité (marine)",
+      "01-07": "cloison et bruit (ciel)"
+    },
+    "igfb_photos_deja_en_place": [
+      "01-02 crédence",
+      "01-04 devanture (image floutée)",
+      "01-06 salon moulures",
+      "01-08 mur rouge"
+    ],
+    "reels_20h": {
+      "01-03": "sol en étapes",
+      "01-05": "couleur commerces",
+      "01-07": "couleurs chaudes"
+    },
+    "linkedin_page": "02 au 08/01, même sujet qu'IG/FB",
+    "linkedin_perso": {
+      "01-02": "terrasse",
+      "01-03": "laque boiseries",
+      "01-04": "texte: travail invisible",
+      "01-05": "meuble TV",
+      "01-06": "tache d'humidité",
+      "01-07": "texte: devis et écoute",
+      "01-08": "cabinet dentaire"
+    },
+    "google": {
+      "01-04": "dégât des eaux",
+      "01-07": "papier peint panoramique"
+    }
   },
-  "stories_25_12_01_01": {
-   "source": "sources/stories_2026-12-25_01-01.json",
-   "sujets": [
-    "25/12 boiseries blanches",
-    "26/12 dossier CEE",
-    "27/12 mosaïque blanche",
-    "28/12 rénover un parquet",
-    "29/12 papier peint relief",
-    "30/12 faux plafond courbe",
-    "31/12 merci 2026",
-    "01/01 bonne année"
-   ]
+  "semaine_2027_01_09_12": {
+    "cree_le": "2026-12-23",
+    "igfb": {
+      "01-09": "photo salon ancien moulures (pierre)",
+      "01-10": "carte papier peint : préparer le mur (marine)",
+      "01-11": "photo douche faïence bleue (déjà en place)",
+      "01-12": "carte faux plafond, à quoi ça sert (pierre)"
+    },
+    "linkedin_page": "09 au 12/01, même sujet qu'IG/FB",
+    "linkedin_perso": {
+      "01-09": "4 erreurs avant de peindre (carte)",
+      "01-10": "cloison et bruit (carte)",
+      "01-11": "texte: finitions de peinture, mat/velours/satiné",
+      "01-12": "douche et étanchéité (carte)"
+    },
+    "google": {
+      "01-11": "faux plafond / plâtrerie Lyon 6e (photo faux plafond spots)"
+    },
+    "stories_18h": {
+      "01-02": "étanchéité (photo)",
+      "01-03": "un projet ? (carte)",
+      "01-04": "mur lisse (photo)",
+      "01-05": "douche vrai/faux (carte)",
+      "01-06": "couloir bleu marine (photo)",
+      "01-07": "cloison bruit (carte)",
+      "01-08": "dégât des eaux AVANT/APRÈS (split)",
+      "01-09": "papier peint bleu nuit (photo)",
+      "01-10": "mur lisse papier peint (carte)",
+      "01-11": "dalles pierre (photo)",
+      "01-12": "gaines faux plafond (carte)"
+    },
+    "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS) ; reels déjà en place : 3, 5, 7/01",
+    "verif": "Planning vérifié le 23/12 : aucun brouillon, tout en autoPublish. Prochaine tâche : suite à partir du 13/01 (IG/FB, LinkedIn page et perso), Google jeudi 14/01, stories à partir du 13/01."
+  },
+  "semaine_2027_01_13_19": {
+    "cree_le": "2026-12-30",
+    "igfb": {
+      "01-13": "photo cloisons plaques de plâtre (blanc)",
+      "01-14": "carte finitions de peinture (ciel)",
+      "01-15": "carte avant le chantier, 3 points (marine)",
+      "01-16": "photo faïence blanche joints foncés (pierre)",
+      "01-17": "photo papier peint art déco vert sombre (blanc)",
+      "01-18": "carte cloison étape par étape (pierre)",
+      "01-19": "photo plaques hydrofuges salle de bains (ciel)"
+    },
+    "linkedin_page": "13 au 19/01, même sujet qu'IG/FB",
+    "linkedin_perso": {
+      "01-13": "carte faux plafond (reprise page 12/01)",
+      "01-14": "texte : un seul interlocuteur",
+      "01-15": "carte finitions (reprise page 14/01)",
+      "01-16": "photo cloisons (reprise page 13/01)",
+      "01-17": "texte : couleur à plusieurs heures",
+      "01-18": "photo faïence joints (reprise page 16/01)",
+      "01-19": "carte étapes cloison (reprise page 18/01)"
+    },
+    "google": {
+      "01-14": "douche à l'italienne carrelage Lyon 6e",
+      "01-18": "sol PVC bureaux Lyon"
+    },
+    "stories_18h": {
+      "01-13": "cloison (carte)",
+      "01-14": "carreaux à motifs (photo)",
+      "01-15": "accès dégagé (carte)",
+      "01-16": "escalier chêne (photo)",
+      "01-17": "couleur (carte)",
+      "01-18": "WC carrelage grand format (photo)",
+      "01-19": "papier peint géométrique (photo)"
+    },
+    "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS)",
+    "verif": "Planning vérifié le 30/12 : tout programmé jusqu'au 12/01, aucun brouillon. Prochaine tâche : suite à partir du 20/01 (Google jeudi 21/01 puis lundi 25/01 ; IG/FB, LinkedIn, stories dès le 20/01)."
+  },
+  "semaine_2027_01_20_02_11": {
+    "cree_le": "2026-12-31",
+    "igfb": {
+      "01-20": "C sol/support (marine)",
+      "01-21": "P sol géométrique (pierre)",
+      "01-22": "P couloir bleu marine (blanc)",
+      "01-23": "C deux couches (ciel)",
+      "01-24": "P parquet couloir (marine)",
+      "01-25": "C reboucher/enduire (pierre)",
+      "01-26": "C peindre un plafond (blanc)",
+      "01-27": "P boiseries blanches (ciel)",
+      "01-28": "C joints carrelage (dégradé)",
+      "01-29": "P plafond isolé (pierre)",
+      "01-30": "P papier peint triangles (blanc)",
+      "01-31": "P douche niche (marine)",
+      "02-01": "C toile de verre (ciel)",
+      "02-02": "C raccord papier peint (pierre)",
+      "02-03": "P papier peint verrière (dégradé)",
+      "02-04": "C calepinage (blanc)",
+      "02-05": "P moquette bureaux (ciel)",
+      "02-06": "C peinture en dernier (marine)",
+      "02-07": "P accueil vert olive (pierre)",
+      "02-08": "C poncer/vitrifier parquet (blanc)",
+      "02-09": "C pièce peu lumineuse (ciel)",
+      "02-10": "P carrelage effet métal (marine)",
+      "02-11": "C dégât des eaux (pierre)"
+    },
+    "linkedin_page": "20/01 au 11/02, même sujet qu'IG/FB",
+    "linkedin_perso": {
+      "textes_seuls": [
+        "01-21 préparer ses projets en janvier",
+        "01-25 métiers qui se succèdent",
+        "01-29 particuliers et professionnels",
+        "02-01 chantier propre",
+        "02-05 qualifications et assurances",
+        "02-08 choisir une peinture (3 questions)",
+        "02-11 merci aux clients"
+      ],
+      "reprises": "01-20 art déco, 01-22 hydrofuge, 01-23 sol géométrique, 01-24 sols, 01-26 couloir bleu, 01-27 deux couches, 01-28 parquet, 01-30 reboucher, 01-31 plafond, 02-02 boiseries, 02-03 joints, 02-04 isolation, 02-06 triangles, 02-07 douche niche, 02-09 raccord, 02-10 verrière"
+    },
+    "google": {
+      "01-21": "peintre Lyon 6e",
+      "01-25": "papier peint",
+      "01-28": "carrelage salle de bains",
+      "02-01": "parquet",
+      "02-04": "isolation intérieure",
+      "02-08": "peinture de façade",
+      "02-11": "ragréage de sol"
+    },
+    "stories_18h": "20/01 au 11/02 (sources/stories_2027-01-20_02-11.json, ig/stories/w27/)",
+    "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS ; reel « Tu choisis laquelle » non fait cette fois)",
+    "verif": "Planning vérifié le 31/12/2026 : tout en autoPublish, aucun brouillon, aucun « artisan ». Prochaine tâche : suite à partir du 12/02 (Google lundi 15/02, jeudi 18/02)."
+  },
+  "semaine_2027_02_12_14": {
+    "ig_fb": [
+      "12/02 photo terrazzo douche faience",
+      "13/02 carte devis photos",
+      "14/02 photo cuisine bordeaux"
+    ],
+    "linkedin_perso": [
+      "12/02 reprise effet metal",
+      "13/02 reprise calepinage",
+      "14/02 texte seul liste des pieces"
+    ],
+    "stories": [
+      "12/02 fresque",
+      "13/02 photos devis",
+      "14/02 parquet turquoise"
+    ],
+    "reel": "14/02 20h Tu choisis laquelle sols (musique 1256638451637432)",
+    "google": "aucun (prochain lundi 15/02)"
   }
- },
- "verif_2026_12_09": "Planning vérifié dans Metricool : posts IG/FB, LinkedIn page, LinkedIn perso et Google couverts jusqu'au 01/01/2027 (aucun brouillon). Stories ajoutées 17-24/12.",
- "semaine_2027_01_02_08": {
-  "igfb_cartes": {
-   "01-03": "erreurs avant de peindre (pierre)",
-   "01-05": "douche et étanchéité (marine)",
-   "01-07": "cloison et bruit (ciel)"
-  },
-  "igfb_photos_deja_en_place": [
-   "01-02 crédence",
-   "01-04 devanture (image floutée)",
-   "01-06 salon moulures",
-   "01-08 mur rouge"
-  ],
-  "reels_20h": {
-   "01-03": "sol en étapes",
-   "01-05": "couleur commerces",
-   "01-07": "couleurs chaudes"
-  },
-  "linkedin_page": "02 au 08/01, même sujet qu'IG/FB",
-  "linkedin_perso": {
-   "01-02": "terrasse",
-   "01-03": "laque boiseries",
-   "01-04": "texte: travail invisible",
-   "01-05": "meuble TV",
-   "01-06": "tache d'humidité",
-   "01-07": "texte: devis et écoute",
-   "01-08": "cabinet dentaire"
-  },
-  "google": {
-   "01-04": "dégât des eaux",
-   "01-07": "papier peint panoramique"
-  }
- },
- "semaine_2027_01_09_12": {
-  "cree_le": "2026-12-23",
-  "igfb": {
-   "01-09": "photo salon ancien moulures (pierre)",
-   "01-10": "carte papier peint : préparer le mur (marine)",
-   "01-11": "photo douche faïence bleue (déjà en place)",
-   "01-12": "carte faux plafond, à quoi ça sert (pierre)"
-  },
-  "linkedin_page": "09 au 12/01, même sujet qu'IG/FB",
-  "linkedin_perso": {
-   "01-09": "4 erreurs avant de peindre (carte)",
-   "01-10": "cloison et bruit (carte)",
-   "01-11": "texte: finitions de peinture, mat/velours/satiné",
-   "01-12": "douche et étanchéité (carte)"
-  },
-  "google": {
-   "01-11": "faux plafond / plâtrerie Lyon 6e (photo faux plafond spots)"
-  },
-  "stories_18h": {
-   "01-02": "étanchéité (photo)",
-   "01-03": "un projet ? (carte)",
-   "01-04": "mur lisse (photo)",
-   "01-05": "douche vrai/faux (carte)",
-   "01-06": "couloir bleu marine (photo)",
-   "01-07": "cloison bruit (carte)",
-   "01-08": "dégât des eaux AVANT/APRÈS (split)",
-   "01-09": "papier peint bleu nuit (photo)",
-   "01-10": "mur lisse papier peint (carte)",
-   "01-11": "dalles pierre (photo)",
-   "01-12": "gaines faux plafond (carte)"
-  },
-  "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS) ; reels déjà en place : 3, 5, 7/01",
-  "verif": "Planning vérifié le 23/12 : aucun brouillon, tout en autoPublish. Prochaine tâche : suite à partir du 13/01 (IG/FB, LinkedIn page et perso), Google jeudi 14/01, stories à partir du 13/01."
- },
- "semaine_2027_01_13_19": {
-  "cree_le": "2026-12-30",
-  "igfb": {
-   "01-13": "photo cloisons plaques de plâtre (blanc)",
-   "01-14": "carte finitions de peinture (ciel)",
-   "01-15": "carte avant le chantier, 3 points (marine)",
-   "01-16": "photo faïence blanche joints foncés (pierre)",
-   "01-17": "photo papier peint art déco vert sombre (blanc)",
-   "01-18": "carte cloison étape par étape (pierre)",
-   "01-19": "photo plaques hydrofuges salle de bains (ciel)"
-  },
-  "linkedin_page": "13 au 19/01, même sujet qu'IG/FB",
-  "linkedin_perso": {
-   "01-13": "carte faux plafond (reprise page 12/01)",
-   "01-14": "texte : un seul interlocuteur",
-   "01-15": "carte finitions (reprise page 14/01)",
-   "01-16": "photo cloisons (reprise page 13/01)",
-   "01-17": "texte : couleur à plusieurs heures",
-   "01-18": "photo faïence joints (reprise page 16/01)",
-   "01-19": "carte étapes cloison (reprise page 18/01)"
-  },
-  "google": {
-   "01-14": "douche à l'italienne carrelage Lyon 6e",
-   "01-18": "sol PVC bureaux Lyon"
-  },
-  "stories_18h": {
-   "01-13": "cloison (carte)",
-   "01-14": "carreaux à motifs (photo)",
-   "01-15": "accès dégagé (carte)",
-   "01-16": "escalier chêne (photo)",
-   "01-17": "couleur (carte)",
-   "01-18": "WC carrelage grand format (photo)",
-   "01-19": "papier peint géométrique (photo)"
-  },
-  "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS)",
-  "verif": "Planning vérifié le 30/12 : tout programmé jusqu'au 12/01, aucun brouillon. Prochaine tâche : suite à partir du 20/01 (Google jeudi 21/01 puis lundi 25/01 ; IG/FB, LinkedIn, stories dès le 20/01)."
- },
- "semaine_2027_01_20_02_11": {
-  "cree_le": "2026-12-31",
-  "igfb": {
-   "01-20": "C sol/support (marine)",
-   "01-21": "P sol géométrique (pierre)",
-   "01-22": "P couloir bleu marine (blanc)",
-   "01-23": "C deux couches (ciel)",
-   "01-24": "P parquet couloir (marine)",
-   "01-25": "C reboucher/enduire (pierre)",
-   "01-26": "C peindre un plafond (blanc)",
-   "01-27": "P boiseries blanches (ciel)",
-   "01-28": "C joints carrelage (dégradé)",
-   "01-29": "P plafond isolé (pierre)",
-   "01-30": "P papier peint triangles (blanc)",
-   "01-31": "P douche niche (marine)",
-   "02-01": "C toile de verre (ciel)",
-   "02-02": "C raccord papier peint (pierre)",
-   "02-03": "P papier peint verrière (dégradé)",
-   "02-04": "C calepinage (blanc)",
-   "02-05": "P moquette bureaux (ciel)",
-   "02-06": "C peinture en dernier (marine)",
-   "02-07": "P accueil vert olive (pierre)",
-   "02-08": "C poncer/vitrifier parquet (blanc)",
-   "02-09": "C pièce peu lumineuse (ciel)",
-   "02-10": "P carrelage effet métal (marine)",
-   "02-11": "C dégât des eaux (pierre)"
-  },
-  "linkedin_page": "20/01 au 11/02, même sujet qu'IG/FB",
-  "linkedin_perso": {
-   "textes_seuls": [
-    "01-21 préparer ses projets en janvier",
-    "01-25 métiers qui se succèdent",
-    "01-29 particuliers et professionnels",
-    "02-01 chantier propre",
-    "02-05 qualifications et assurances",
-    "02-08 choisir une peinture (3 questions)",
-    "02-11 merci aux clients"
-   ],
-   "reprises": "01-20 art déco, 01-22 hydrofuge, 01-23 sol géométrique, 01-24 sols, 01-26 couloir bleu, 01-27 deux couches, 01-28 parquet, 01-30 reboucher, 01-31 plafond, 02-02 boiseries, 02-03 joints, 02-04 isolation, 02-06 triangles, 02-07 douche niche, 02-09 raccord, 02-10 verrière"
-  },
-  "google": {
-   "01-21": "peintre Lyon 6e",
-   "01-25": "papier peint",
-   "01-28": "carrelage salle de bains",
-   "02-01": "parquet",
-   "02-04": "isolation intérieure",
-   "02-08": "peinture de façade",
-   "02-11": "ragréage de sol"
-  },
-  "stories_18h": "20/01 au 11/02 (sources/stories_2027-01-20_02-11.json, ig/stories/w27/)",
-  "reels": "aucun nouveau (pas de nouvelle paire PENDANT/APRÈS ; reel « Tu choisis laquelle » non fait cette fois)",
-  "verif": "Planning vérifié le 31/12/2026 : tout en autoPublish, aucun brouillon, aucun « artisan ». Prochaine tâche : suite à partir du 12/02 (Google lundi 15/02, jeudi 18/02)."
- }
 }

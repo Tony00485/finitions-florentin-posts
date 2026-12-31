@@ -7,7 +7,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | Photo | Déjà utilisée |
 |---|---|
 | carrelage-faience/carrelage-douche-etancheite-avant-pose-receveur.jpg | 2027-01-02 (story) |
-| carrelage-faience/carrelage-douche-faience-blanche-sol-terrazzo.jpg | 2026-12-09 (Reel) |
+| carrelage-faience/carrelage-douche-faience-blanche-sol-terrazzo.jpg | 2026-12-09 (Reel); 2027-02-12 |
 | carrelage-faience/carrelage-douche-faience-bleue-verticale-niche.jpg | 2026-12-27 |
 | carrelage-faience/carrelage-douche-grise-niche-encastree.jpg | 2026-12-09 (Reel); 2027-01-31 |
 | carrelage-faience/carrelage-douche-italienne-gris-receveur-extra-plat.jpg |2026-12-03 (Google); 2027-01-14 (Google) |
@@ -15,12 +15,12 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | carrelage-faience/carrelage-douche-mosaique-hexagonale-banc.jpg | 2026-11-17 |
 | carrelage-faience/carrelage-douche-pierre-travertin-receveur.jpg | 2026-12-03; 2027-02-06 (story) |
 | carrelage-faience/carrelage-escalier-exterieur-marches.jpg | 2026-12-09 (story) |
-| carrelage-faience/carrelage-grand-format-effet-metal-oxyde.jpg | 2026-12-11 (Reel); 2027-02-10 |
+| carrelage-faience/carrelage-grand-format-effet-metal-oxyde.jpg | 2026-12-11 (Reel); 2027-02-10; 2027-02-14 (Reel) |
 | carrelage-faience/carrelage-mur-gris-grand-format-salle-de-bains.jpg | 2026-12-20 (Reel); 2027-01-28 (Google) |
 | carrelage-faience/carrelage-salle-de-bains-mosaique-blanche-baignoire.jpg | 2026-12-20 (Reel); 2026-12-27 (story) |
-| carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg |2026-11-27 (story); 2027-01-14 (story) |
-| carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg | 2026-12-11 (Reel); 2027-01-11 (story); 2027-01-27 (story) |
-| carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg | 2026-12-11 (Reel); 2027-01-21 |
+| carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg |2026-11-27 (story); 2027-01-14 (story); 2027-02-14 (Reel) |
+| carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg | 2026-12-11 (Reel); 2027-01-11 (story); 2027-01-27 (story); 2027-02-14 (Reel) |
+| carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg | 2026-12-11 (Reel); 2027-01-21; 2027-02-14 (Reel) |
 | carrelage-faience/carrelage-terrasse-dalles-sur-plots-effet-bois-maison.jpg | 2026-12-15; 2026-12-14 (story) |
 | carrelage-faience/carrelage-wc-marbre-grand-format-pose.jpg |2026-12-11 (Reel); 2027-01-18 (story) |
 | carrelage-faience/credence-faience-verte-cuisine-carreaux-ciment.jpg | 2026-12-10 |
@@ -44,7 +44,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | papier-peint/papier-peint-acanthe-vert-fonce-mur-bois.jpg | 2026-11-22; 2027-01-25 (Google) |
 | papier-peint/papier-peint-art-deco-eventails-bleu-canard.jpg |11/11/2026; 2027-01-17 (IG/FB, LinkedIn page) |
 | papier-peint/papier-peint-dore-texture-rotonde-porte-cintree.jpg | 2026-12-25; 2027-02-04 (story) |
-| papier-peint/papier-peint-fresque-abstraite-couloir-colore.jpg | 2026-11-29 (story) |
+| papier-peint/papier-peint-fresque-abstraite-couloir-colore.jpg | 2026-11-29 (story); 2027-02-12 (story) |
 | papier-peint/papier-peint-fresque-feuilles-terracotta-poutres-anciennes.jpg | 2026-12-06 |
 | papier-peint/papier-peint-geometrique-noir-beige-verriere.jpg |2026-11-22 (story); 2027-01-19 (story); 2027-02-03 |
 | papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg | 2026-11-29 (Reel); 2026-12-29 (story); 2027-01-30 |
@@ -54,7 +54,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | peinture/peinture-cabinet-dentaire-mur-bleu-electrique.jpg | 2026-11-26; 2027-01-05 (Reel) |
 | peinture/peinture-couloir-bleu-marine-sol-carrelage.jpg | 2026-12-13 (Reel); 2027-01-06 (story); 2027-01-22 |
 | peinture/peinture-couloir-bleu-nuit-porte-integree.jpg | 2026-12-01; 2027-02-10 (story) |
-| peinture/peinture-cuisine-bordeaux-ilot-central.jpg | 14/11/2026; 2027-01-07 (Reel) |
+| peinture/peinture-cuisine-bordeaux-ilot-central.jpg | 14/11/2026; 2027-01-07 (Reel); 2027-02-14 |
 | peinture/peinture-entree-arche-boiseries-parquet-chevrons.jpg | 2026-12-31 |
 | peinture/peinture-escalier-chene-courbe-blanche-porte-bleu-canard.jpg | 2026-12-12; 2027-02-02 (story) |
 | peinture/peinture-espace-pause-orange-terracotta-credence-verte.jpg | 2026-12-26 |
@@ -104,7 +104,7 @@ Marquer chaque photo utilisée dans la colonne de droite (date).
 | placo/platrerie-faux-plafond-spots-encastres-piece-finie.jpg | 2026-11-21 (Reel); 2026-12-22 (story); 2027-01-11 (Google) |
 | sols/parquet/parquet-chene-clair-piece-vide.jpg | 2026-11-25 (Reel) |
 | sols/parquet/parquet-chene-miel-piece-blanche.jpg | 2026-11-24 (story); 2027-01-03 (Reel); 2027-01-25 (story) ; 2027-02-01 (Google) |
-| sols/parquet/parquet-chene-naturel-murs-turquoise.jpg | 2026-12-13 (Reel) |
+| sols/parquet/parquet-chene-naturel-murs-turquoise.jpg | 2026-12-13 (Reel); 2027-02-14 (story) |
 | sols/parquet/parquet-chene-pose-colle-en-cours-lames-visibles.jpg | 2026-12-31 (Google); 2027-01-03 (Reel) |
 | sols/parquet/parquet-couloir-chene-clair-lumiere-naturelle.jpg | 2026-11-25 (Reel); 2027-01-24 |
 | sols/parquet/parquet-escalier-chene-naturel.jpg |2026-11-24; 2027-01-16 (story) |
