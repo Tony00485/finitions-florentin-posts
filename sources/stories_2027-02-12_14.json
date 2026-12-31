@@ -1,0 +1,33 @@
+[
+ {
+  "out": "2027-02-12_story_fresque",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/papier-peint/papier-peint-fresque-abstraite-couloir-colore.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PAPIER PEINT",
+  "title": "Une fresque abstraite dans un couloir.",
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2027-02-13_story_photos",
+  "kind": "card",
+  "theme": "ciel",
+  "kick": "DEVIS GRATUIT",
+  "title": "Un projet ? Envoyez-nous des photos.",
+  "sub": "En message privé, avec ce que vous souhaitez changer.",
+  "foot": "Rénovation à Lyon"
+ },
+ {
+  "out": "2027-02-14_story_turquoise",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/sols/parquet/parquet-chene-naturel-murs-turquoise.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PARQUET",
+  "title": "Un parquet chêne, des murs turquoise.",
+  "foot": "Parquet et peinture"
+ }
+]

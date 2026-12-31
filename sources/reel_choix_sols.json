@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "photo": "photos_selection/carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg",
+   "tag": "1 · NOIR ET BLANC",
+   "cap": "Un sol géométrique",
+   "hook": "Tu choisis laquelle ? 1, 2, 3 ou 4"
+  },
+  {
+   "photo": "photos_selection/carrelage-faience/carrelage-sol-carreaux-de-ciment-motifs-etoiles.jpg",
+   "tag": "2 · CARREAUX DE CIMENT",
+   "cap": "Des motifs en étoiles"
+  },
+  {
+   "photo": "photos_selection/carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg",
+   "tag": "3 · PIERRE NATURELLE",
+   "cap": "Des dalles en salle de bains"
+  },
+  {
+   "photo": "photos_selection/carrelage-faience/carrelage-grand-format-effet-metal-oxyde.jpg",
+   "tag": "4 · EFFET MÉTAL",
+   "cap": "Un grand format oxydé"
+  }
+ ],
+ "end": {
+  "kind": "card",
+  "theme": "degrade",
+  "kick": "CARRELAGE · LYON",
+  "title": "Ton choix ?",
+  "sub": "Réponds 1, 2, 3 ou 4 en commentaire. Abonne-toi pour suivre nos chantiers.",
+  "foot": "Devis gratuit · message privé"
+ },
+ "dur": 2.4,
+ "fade": 0.5
+}

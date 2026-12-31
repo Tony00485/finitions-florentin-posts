@@ -1,0 +1,37 @@
+[
+ {
+  "out": "2027-02-12_photo_terrazzo",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/carrelage-faience/carrelage-douche-faience-blanche-sol-terrazzo.jpg",
+  "pos": "50% 50%",
+  "kick": "CARRELAGE · DOUCHE",
+  "title": "Une douche en faïence blanche, sol terrazzo.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-02-13_n_devis_photos",
+  "theme": "marine",
+  "kind": "checks",
+  "kick": "DEVIS GRATUIT",
+  "title": "Pour un devis, ce qui nous aide.",
+  "items": [
+   "Quelques photos de la pièce",
+   "Les dimensions approximatives",
+   "Ce que vous souhaitez changer"
+  ],
+  "foot": "Rénovation à Lyon"
+ },
+ {
+  "out": "2027-02-14_photo_bordeaux",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/peinture/peinture-cuisine-bordeaux-ilot-central.jpg",
+  "pos": "50% 50%",
+  "kick": "PEINTURE · CUISINE",
+  "title": "Une cuisine bordeaux avec îlot central.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Peinture intérieure"
+ }
+]
