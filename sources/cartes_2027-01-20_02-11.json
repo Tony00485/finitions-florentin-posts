@@ -1,0 +1,344 @@
+[
+ {
+  "out": "2027-01-20_n_sol_support",
+  "theme": "marine",
+  "kind": "tiles",
+  "kick": "SOLS",
+  "title": "Avant de poser un sol, le support compte.",
+  "items": [
+   [
+    "Plan",
+    "Un ragréage peut rattraper les petits défauts"
+   ],
+   [
+    "Propre",
+    "Sans poussière ni résidu"
+   ],
+   [
+    "Sec",
+    "L'humidité se vérifie avant la pose"
+   ],
+   [
+    "Solide",
+    "Un support qui ne bouge pas"
+   ]
+  ],
+  "foot": "Carrelage et sols"
+ },
+ {
+  "out": "2027-01-21_photo_geometrique",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/carrelage-faience/carrelage-sol-geometrique-noir-et-blanc.jpg",
+  "pos": "50% 50%",
+  "kick": "CARRELAGE · SOL",
+  "title": "Un sol géométrique en noir et blanc.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-01-22_photo_couloir_bleu",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/peinture/peinture-couloir-bleu-marine-sol-carrelage.jpg",
+  "pos": "50% 50%",
+  "kick": "PEINTURE · COULOIR",
+  "title": "Un couloir peint en bleu marine.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-01-23_n_deux_couches",
+  "theme": "ciel",
+  "kind": "duo",
+  "kick": "VRAI OU FAUX",
+  "title": "Deux couches de peinture, c'est toujours utile ?",
+  "items": [
+   [
+    "En général, oui",
+    "La 2e couche uniformise la teinte et la finition."
+   ],
+   [
+    "Selon le support",
+    "Une sous-couche peut être nécessaire avant."
+   ]
+  ],
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-01-24_photo_parquet_couloir",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/sols/parquet/parquet-couloir-chene-clair-lumiere-naturelle.jpg",
+  "pos": "50% 55%",
+  "kick": "PARQUET",
+  "title": "Un couloir en parquet de chêne clair.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Parquet et sols"
+ },
+ {
+  "out": "2027-01-25_n_reboucher",
+  "theme": "pierre",
+  "kind": "duo",
+  "kick": "PRÉPARATION DES MURS",
+  "title": "Reboucher ou enduire ?",
+  "items": [
+   [
+    "Rebouchage",
+    "Pour un trou, une fissure ou un défaut isolé."
+   ],
+   [
+    "Enduit de lissage",
+    "Pour une surface entière irrégulière."
+   ]
+  ],
+  "foot": "Peinture et plâtrerie"
+ },
+ {
+  "out": "2027-01-26_n_plafond",
+  "theme": "blanc",
+  "kind": "numbers",
+  "kick": "PEINTURE",
+  "title": "Peindre un plafond : par où commencer ?",
+  "items": [
+   [
+    "Protéger",
+    "Sol et meubles couverts"
+   ],
+   [
+    "Préparer",
+    "Les angles et les petits défauts"
+   ],
+   [
+    "Peindre",
+    "Le plafond d'abord, les murs ensuite"
+   ]
+  ],
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-01-27_photo_boiseries",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/peinture/peinture-salon-boiseries-blanches-cheminee-marbre-parquet.jpg",
+  "pos": "50% 50%",
+  "kick": "PEINTURE · SALON",
+  "title": "Des boiseries blanches autour d'une cheminée.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-01-28_n_joints",
+  "theme": "degrade",
+  "kind": "duo",
+  "kick": "CARRELAGE",
+  "title": "Quelle couleur de joint choisir ?",
+  "items": [
+   [
+    "Ton sur ton",
+    "Un rendu discret, qui laisse parler le carreau."
+   ],
+   [
+    "Contrasté",
+    "Un joint qui dessine chaque rangée."
+   ]
+  ],
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-01-29_photo_isolation",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/isolation/isolation-plafond-laine-de-verre-ossature-metallique-chambre.jpg",
+  "pos": "50% 40%",
+  "kick": "ISOLATION PAR L'INTÉRIEUR",
+  "title": "Un plafond isolé sur ossature métallique.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Isolation intérieure"
+ },
+ {
+  "out": "2027-01-30_photo_triangles",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/papier-peint/papier-peint-mur-triangles-3d-salon-poutres-blanches.jpg",
+  "pos": "50% 50%",
+  "kick": "PAPIER PEINT",
+  "title": "Un mur à motif de triangles en relief.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2027-01-31_photo_douche_niche",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/carrelage-faience/carrelage-douche-grise-niche-encastree.jpg",
+  "pos": "50% 50%",
+  "kick": "CARRELAGE · DOUCHE",
+  "title": "Une douche grise avec niche encastrée.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-02-01_n_toile_verre",
+  "theme": "ciel",
+  "kind": "checks",
+  "kick": "PAPIER PEINT ET PEINTURE",
+  "title": "À quoi sert une toile de verre ?",
+  "items": [
+   "À renforcer un mur",
+   "À masquer de petites fissures",
+   "À donner un support régulier"
+  ],
+  "foot": "Papier peint et peinture"
+ },
+ {
+  "out": "2027-02-02_n_raccord",
+  "theme": "pierre",
+  "kind": "duo",
+  "kick": "PAPIER PEINT",
+  "title": "Le raccord, c'est quoi ?",
+  "items": [
+   [
+    "Le motif",
+    "Il doit se prolonger d'un lé à l'autre."
+   ],
+   [
+    "La commande",
+    "Un papier à motif demande un peu de marge."
+   ]
+  ],
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2027-02-03_photo_verriere",
+  "kind": "photo",
+  "theme": "degrade",
+  "photo": "photos_selection/papier-peint/papier-peint-geometrique-noir-beige-verriere.jpg",
+  "pos": "50% 50%",
+  "kick": "PAPIER PEINT",
+  "title": "Un décor géométrique devant une verrière.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2027-02-04_n_calepinage",
+  "theme": "blanc",
+  "kind": "checks",
+  "kick": "CARRELAGE",
+  "title": "Le calepinage, avant de poser.",
+  "items": [
+   "Le plan de pose des carreaux",
+   "Les coupes placées avec soin",
+   "Un résultat plus régulier"
+  ],
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-02-05_photo_moquette",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/sols/pvc-moquette/moquette-dalles-grises-bureaux-lumineux.jpg",
+  "pos": "50% 50%",
+  "kick": "SOLS · BUREAUX",
+  "title": "Des dalles de moquette grises pour des bureaux.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Sols et locaux professionnels"
+ },
+ {
+  "out": "2027-02-06_n_peinture_dernier",
+  "theme": "marine",
+  "kind": "numbers",
+  "kick": "CHANTIER",
+  "title": "Pourquoi la peinture vient en dernier.",
+  "items": [
+   [
+    "Les travaux salissants",
+    "Plâtre, enduit, ponçage"
+   ],
+   [
+    "La préparation",
+    "Le support est lissé et propre"
+   ],
+   [
+    "La peinture",
+    "Elle finit la pièce"
+   ]
+  ],
+  "foot": "Rénovation à Lyon"
+ },
+ {
+  "out": "2027-02-07_photo_olive",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/peinture/peinture-accueil-vert-olive-comptoir-bois-plafond-lamelles.jpg",
+  "pos": "50% 50%",
+  "kick": "PEINTURE · ACCUEIL",
+  "title": "Un accueil peint en vert olive.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Peinture pour professionnels"
+ },
+ {
+  "out": "2027-02-08_n_vitrification",
+  "theme": "blanc",
+  "kind": "checks",
+  "kick": "PARQUET",
+  "title": "Poncer et vitrifier un parquet.",
+  "items": [
+   "Le ponçage retire l'ancienne finition",
+   "Le vitrificateur protège le bois",
+   "Un parquet remis à neuf"
+  ],
+  "foot": "Parquet et sols"
+ },
+ {
+  "out": "2027-02-09_n_piece_sombre",
+  "theme": "ciel",
+  "kind": "duo",
+  "kick": "COULEUR",
+  "title": "Une pièce peu lumineuse : quelle teinte ?",
+  "items": [
+   [
+    "Une teinte claire",
+    "Elle renvoie davantage la lumière."
+   ],
+   [
+    "Une teinte soutenue",
+    "Elle donne du caractère à la pièce."
+   ]
+  ],
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-02-10_photo_metal",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/carrelage-faience/carrelage-grand-format-effet-metal-oxyde.jpg",
+  "pos": "50% 50%",
+  "kick": "CARRELAGE",
+  "title": "Un carrelage grand format effet métal oxydé.",
+  "sub": "Réalisé par Finitions Florentin.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-02-11_n_degat_eaux",
+  "theme": "pierre",
+  "kind": "numbers",
+  "kick": "DÉGÂT DES EAUX",
+  "title": "Après un sinistre, trois repères.",
+  "items": [
+   [
+    "Déclarer",
+    "Au plus tard sous 5 jours ouvrés à l'assureur"
+   ],
+   [
+    "Chiffrer",
+    "Un devis détaillé pour l'assureur"
+   ],
+   [
+    "Remettre en état",
+    "Peinture, plâtrerie, sols"
+   ]
+  ],
+  "foot": "Sinistres à Lyon"
+ }
+]

@@ -1,0 +1,231 @@
+[
+ {
+  "out": "2027-01-20_story_sol",
+  "kind": "card",
+  "theme": "marine",
+  "kick": "SOLS",
+  "title": "Un sol se prépare avant la pose.",
+  "sub": "Plan, propre, sec, solide.",
+  "foot": "Carrelage et sols"
+ },
+ {
+  "out": "2027-01-21_story_galets",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/carrelage-faience/carrelage-douche-mosaique-galets-naturels.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "CARRELAGE",
+  "title": "Une douche en mosaïque de galets.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-01-22_story_projet_peinture",
+  "kind": "card",
+  "theme": "blanc",
+  "kick": "PEINTURE",
+  "title": "Un projet de peinture ?",
+  "sub": "Envoyez-nous quelques photos en message privé.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-01-23_story_arches",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/peinture/peinture-mur-arches-peintes-tons-doux.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PEINTURE",
+  "title": "Des arches peintes en tons doux.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-01-24_story_finition",
+  "kind": "card",
+  "theme": "ciel",
+  "kick": "FINITIONS",
+  "title": "Mat, velours ou satiné ?",
+  "sub": "Selon le rendu voulu.",
+  "foot": "Peinture et finitions"
+ },
+ {
+  "out": "2027-01-25_story_parquet_miel",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/sols/parquet/parquet-chene-miel-piece-blanche.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PARQUET",
+  "title": "Du chêne miel dans une pièce blanche.",
+  "foot": "Parquet et sols"
+ },
+ {
+  "out": "2027-01-26_story_reboucher",
+  "kind": "card",
+  "theme": "pierre",
+  "kick": "PRÉPARATION",
+  "title": "Reboucher ou enduire ?",
+  "sub": "Local pour un défaut, global pour une surface irrégulière.",
+  "foot": "Peinture et plâtrerie"
+ },
+ {
+  "out": "2027-01-27_story_dalles_pierre",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/carrelage-faience/carrelage-sol-dalles-pierre-naturelle-salle-de-bains.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "CARRELAGE",
+  "title": "Des dalles de pierre naturelle au sol.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-01-28_story_joint",
+  "kind": "card",
+  "theme": "degrade",
+  "kick": "CARRELAGE",
+  "title": "Le joint, un détail qui compte.",
+  "sub": "Ton sur ton ou contrasté.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-01-29_story_meuble_tv",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/placo/placo-meuble-tv-niches-sur-mesure.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PLÂTRERIE",
+  "title": "Un meuble TV avec niches sur mesure.",
+  "foot": "Plâtrerie sur mesure"
+ },
+ {
+  "out": "2027-01-30_story_papier_peint",
+  "kind": "card",
+  "theme": "ciel",
+  "kick": "PAPIER PEINT",
+  "title": "Un projet de papier peint ?",
+  "sub": "Parlez-nous de votre mur en message privé.",
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2027-01-31_story_pvc_beton",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/sols/pvc-moquette/sol-pvc-dalles-effet-beton-gris.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "SOLS",
+  "title": "Des dalles PVC effet béton gris.",
+  "foot": "Sols PVC et moquette"
+ },
+ {
+  "out": "2027-02-01_story_interlocuteur",
+  "kind": "card",
+  "theme": "marine",
+  "kick": "UN SEUL INTERLOCUTEUR",
+  "title": "Plâtrerie, peinture, sols.",
+  "sub": "Un seul contact, du début à la fin.",
+  "foot": "Rénovation à Lyon"
+ },
+ {
+  "out": "2027-02-02_story_escalier",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/peinture/peinture-escalier-chene-courbe-blanche-porte-bleu-canard.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PEINTURE",
+  "title": "Un escalier en chêne, une porte bleu canard.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-02-03_story_plafond",
+  "kind": "card",
+  "theme": "pierre",
+  "kick": "PLAFONDS",
+  "title": "Un plafond se prépare.",
+  "sub": "Protéger, préparer, peindre.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-02-04_story_dore",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/papier-peint/papier-peint-dore-texture-rotonde-porte-cintree.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PAPIER PEINT",
+  "title": "Un papier peint doré texturé.",
+  "foot": "Pose de papier peint"
+ },
+ {
+  "out": "2027-02-05_story_devis",
+  "kind": "card",
+  "theme": "blanc",
+  "kick": "DEVIS GRATUIT",
+  "title": "Un projet à Lyon ?",
+  "sub": "Écrivez-nous en message privé.",
+  "foot": "Rénovation à Lyon"
+ },
+ {
+  "out": "2027-02-06_story_travertin",
+  "kind": "photo",
+  "theme": "marine",
+  "photo": "photos_selection/carrelage-faience/carrelage-douche-pierre-travertin-receveur.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "CARRELAGE",
+  "title": "Une douche en pierre travertin.",
+  "foot": "Carrelage et faïence"
+ },
+ {
+  "out": "2027-02-07_story_petite_piece",
+  "kind": "card",
+  "theme": "ciel",
+  "kick": "COULEUR",
+  "title": "Testez la teinte sur le mur.",
+  "sub": "Regardez-la à plusieurs heures du jour.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-02-08_story_parquet_olive",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/sols/parquet/parquet-piece-lumineuse-mur-vert-olive.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PARQUET",
+  "title": "Un parquet et un mur vert olive.",
+  "foot": "Parquet et sols"
+ },
+ {
+  "out": "2027-02-09_story_metiers",
+  "kind": "card",
+  "theme": "degrade",
+  "kick": "NOS MÉTIERS",
+  "title": "Finitions, du sol au plafond.",
+  "sub": "Peinture, plâtrerie, isolation, carrelage, sols.",
+  "foot": "Rénovation à Lyon"
+ },
+ {
+  "out": "2027-02-10_story_bleu_nuit",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/peinture/peinture-couloir-bleu-nuit-porte-integree.jpg",
+  "pos": "50% 50%",
+  "paneltop": 1230,
+  "kick": "PEINTURE",
+  "title": "Un couloir bleu nuit, porte intégrée.",
+  "foot": "Peinture intérieure"
+ },
+ {
+  "out": "2027-02-11_story_sinistre",
+  "kind": "card",
+  "theme": "pierre",
+  "kick": "SINISTRES",
+  "title": "Après un dégât des eaux.",
+  "sub": "Devis détaillé pour votre assureur.",
+  "foot": "Sinistres à Lyon"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "out": "2027-01-21_google43",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/peinture/peinture-salon-moulures-cheminee-placards-blancs.jpg",
+  "pos": "50% 50%",
+  "kick": "PEINTURE · LYON 6E",
+  "title": "Peintre à Lyon 6e.",
+  "sub": "Murs, moulures et boiseries."
+ },
+ {
+  "out": "2027-01-25_google43",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/papier-peint/papier-peint-acanthe-vert-fonce-mur-bois.jpg",
+  "pos": "50% 50%",
+  "kick": "PAPIER PEINT · LYON",
+  "title": "Pose de papier peint à Lyon.",
+  "sub": "Un mur qui prend du caractère."
+ },
+ {
+  "out": "2027-01-28_google43",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/carrelage-faience/carrelage-mur-gris-grand-format-salle-de-bains.jpg",
+  "pos": "50% 50%",
+  "kick": "CARRELAGE · LYON",
+  "title": "Salle de bains carrelée à Lyon.",
+  "sub": "Carrelage mural grand format."
+ },
+ {
+  "out": "2027-02-01_google43",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/sols/parquet/parquet-chene-miel-piece-blanche.jpg",
+  "pos": "50% 50%",
+  "kick": "PARQUET · LYON",
+  "title": "Parquet à Lyon.",
+  "sub": "Pose, ponçage et vitrification."
+ },
+ {
+  "out": "2027-02-04_google43",
+  "kind": "photo",
+  "theme": "blanc",
+  "photo": "photos_selection/isolation/isolation-plafond-laine-de-verre-ossature-metallique-chambre.jpg",
+  "pos": "50% 50%",
+  "kick": "ISOLATION · LYON",
+  "title": "Isolation intérieure à Lyon.",
+  "sub": "Murs et plafonds, laine de verre."
+ },
+ {
+  "out": "2027-02-08_google43",
+  "kind": "photo",
+  "theme": "ciel",
+  "photo": "photos_selection/peinture/peinture-facade-orange-terrasse-bois-lyon.jpg",
+  "pos": "50% 50%",
+  "kick": "PEINTURE EXTÉRIEURE · LYON",
+  "title": "Peinture de façade à Lyon.",
+  "sub": "Façades et extérieurs."
+ },
+ {
+  "out": "2027-02-11_google43",
+  "kind": "photo",
+  "theme": "pierre",
+  "photo": "photos_selection/sols/sol-ragreage-autolissant-couloir-appartement.jpg",
+  "pos": "50% 50%",
+  "kick": "SOLS · LYON",
+  "title": "Ragréage de sol à Lyon.",
+  "sub": "Un support plan avant la pose."
+ }
+]
